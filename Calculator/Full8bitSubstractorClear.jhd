@@ -1,0 +1,17 @@
+MODULE Full8bitSubstractorClear
+	SUBMODULE FullSubstractor
+		INSTANCE XLXI_1
+	SUBMODULE FullSubstractor
+		INSTANCE XLXI_2
+	SUBMODULE FullSubstractor
+		INSTANCE XLXI_3
+	SUBMODULE FullSubstractor
+		INSTANCE XLXI_4
+	SUBMODULE FullSubstractor
+		INSTANCE XLXI_5
+	SUBMODULE FullSubstractor
+		INSTANCE XLXI_6
+	SUBMODULE FullSubstractor
+		INSTANCE XLXI_7
+	SUBMODULE FullSubstractor
+		INSTANCE XLXI_8

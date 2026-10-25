@@ -1,0 +1,5 @@
+select figure at 1350 214 8 -branches -sn=1
+select figure at 1502 362 8 -branches -sn=1
+select figure at 748 707 8 -branches -sn=1
+select all in -2147483648 -2147483648 2147483647 2147483647 -sn=1
+select all in -2147483648 -2147483648 2147483647 2147483647 -sn=1

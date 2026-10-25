@@ -1,0 +1,128 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : Mux_4x1_8bit.vf
+// /___/   /\     Timestamp : 10/23/2026 15:36:51
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family artix7 -verilog /home/ise/shared/tech_day/calculator2/Mux_4x1_8bit.vf -w /home/ise/shared/tech_day/calculator2/Mux_4x1_8bit.sch
+//Design Name: Mux_4x1_8bit
+//Device: artix7
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module Mux_2x1_MUSER_Mux_4x1_8bit(A, 
+                                  B, 
+                                  S, 
+                                  Y);
+
+    input A;
+    input B;
+    input S;
+   output Y;
+   
+   wire XLXN_1;
+   wire XLXN_2;
+   wire XLXN_4;
+   
+   AND2  XLXI_1 (.I0(S), 
+                .I1(B), 
+                .O(XLXN_1));
+   AND2  XLXI_2 (.I0(XLXN_4), 
+                .I1(A), 
+                .O(XLXN_2));
+   OR2  XLXI_3 (.I0(XLXN_2), 
+               .I1(XLXN_1), 
+               .O(Y));
+   INV  XLXI_4 (.I(S), 
+               .O(XLXN_4));
+endmodule
+`timescale 1ns / 1ps
+
+module Four_bit_2X1_Mux_MUSER_Mux_4x1_8bit(A, 
+                                           B, 
+                                           S, 
+                                           Y);
+
+    input [7:0] A;
+    input [7:0] B;
+    input S;
+   output [7:0] Y;
+   
+   
+   Mux_2x1_MUSER_Mux_4x1_8bit  XLXI_4 (.A(A[7]), 
+                                      .B(B[7]), 
+                                      .S(S), 
+                                      .Y(Y[7]));
+   Mux_2x1_MUSER_Mux_4x1_8bit  XLXI_5 (.A(A[6]), 
+                                      .B(B[6]), 
+                                      .S(S), 
+                                      .Y(Y[6]));
+   Mux_2x1_MUSER_Mux_4x1_8bit  XLXI_6 (.A(A[5]), 
+                                      .B(B[5]), 
+                                      .S(S), 
+                                      .Y(Y[5]));
+   Mux_2x1_MUSER_Mux_4x1_8bit  XLXI_7 (.A(A[4]), 
+                                      .B(B[4]), 
+                                      .S(S), 
+                                      .Y(Y[4]));
+   Mux_2x1_MUSER_Mux_4x1_8bit  XLXI_8 (.A(A[3]), 
+                                      .B(B[3]), 
+                                      .S(S), 
+                                      .Y(Y[3]));
+   Mux_2x1_MUSER_Mux_4x1_8bit  XLXI_9 (.A(A[2]), 
+                                      .B(B[2]), 
+                                      .S(S), 
+                                      .Y(Y[2]));
+   Mux_2x1_MUSER_Mux_4x1_8bit  XLXI_10 (.A(A[1]), 
+                                       .B(B[1]), 
+                                       .S(S), 
+                                       .Y(Y[1]));
+   Mux_2x1_MUSER_Mux_4x1_8bit  XLXI_11 (.A(A[0]), 
+                                       .B(B[0]), 
+                                       .S(S), 
+                                       .Y(Y[0]));
+endmodule
+`timescale 1ns / 1ps
+
+module Mux_4x1_8bit(A, 
+                    B, 
+                    C, 
+                    D, 
+                    S0, 
+                    S1, 
+                    Y);
+
+    input [7:0] A;
+    input [7:0] B;
+    input [7:0] C;
+    input [7:0] D;
+    input S0;
+    input S1;
+   output [7:0] Y;
+   
+   wire [7:0] XLXN_5;
+   wire [7:0] XLXN_6;
+   
+   Four_bit_2X1_Mux_MUSER_Mux_4x1_8bit  XLXI_2 (.A(A[7:0]), 
+                                               .B(B[7:0]), 
+                                               .S(S0), 
+                                               .Y(XLXN_5[7:0]));
+   Four_bit_2X1_Mux_MUSER_Mux_4x1_8bit  XLXI_3 (.A(C[7:0]), 
+                                               .B(D[7:0]), 
+                                               .S(S0), 
+                                               .Y(XLXN_6[7:0]));
+   Four_bit_2X1_Mux_MUSER_Mux_4x1_8bit  XLXI_4 (.A(XLXN_5[7:0]), 
+                                               .B(XLXN_6[7:0]), 
+                                               .S(S1), 
+                                               .Y(Y[7:0]));
+endmodule

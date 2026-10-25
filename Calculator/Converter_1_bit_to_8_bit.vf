@@ -1,0 +1,60 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : Converter_1_bit_to_8_bit.vf
+// /___/   /\     Timestamp : 10/23/2026 15:36:55
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family artix7 -verilog /home/ise/shared/tech_day/calculator2/Converter_1_bit_to_8_bit.vf -w /home/ise/shared/tech_day/calculator2/Converter_1_bit_to_8_bit.sch
+//Design Name: Converter_1_bit_to_8_bit
+//Device: artix7
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module Converter_1_bit_to_8_bit(A, 
+                                Y);
+
+    input A;
+   output [7:0] Y;
+   
+   wire XLXN_19;
+   wire XLXN_20;
+   wire XLXN_21;
+   wire XLXN_22;
+   wire XLXN_23;
+   wire XLXN_24;
+   wire XLXN_25;
+   
+   GND  XLXI_1 (.G(XLXN_19));
+   GND  XLXI_2 (.G(XLXN_20));
+   GND  XLXI_3 (.G(XLXN_21));
+   GND  XLXI_4 (.G(XLXN_22));
+   GND  XLXI_5 (.G(XLXN_23));
+   GND  XLXI_8 (.G(XLXN_24));
+   GND  XLXI_9 (.G(XLXN_25));
+   BUF  XLXI_24 (.I(XLXN_19), 
+                .O(Y[7]));
+   BUF  XLXI_32 (.I(XLXN_20), 
+                .O(Y[6]));
+   BUF  XLXI_33 (.I(XLXN_21), 
+                .O(Y[5]));
+   BUF  XLXI_34 (.I(XLXN_22), 
+                .O(Y[4]));
+   BUF  XLXI_35 (.I(XLXN_23), 
+                .O(Y[3]));
+   BUF  XLXI_36 (.I(XLXN_24), 
+                .O(Y[2]));
+   BUF  XLXI_37 (.I(XLXN_25), 
+                .O(Y[1]));
+   BUF  XLXI_38 (.I(A), 
+                .O(Y[0]));
+endmodule

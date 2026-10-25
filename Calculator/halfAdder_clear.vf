@@ -1,0 +1,58 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : halfAdder_clear.vf
+// /___/   /\     Timestamp : 10/23/2026 15:36:43
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family artix7 -verilog /home/ise/shared/tech_day/calculator2/halfAdder_clear.vf -w /home/ise/shared/tech_day/calculator2/halfAdder_clear.sch
+//Design Name: halfAdder_clear
+//Device: artix7
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module halfAdder_clear(A, 
+                       B, 
+                       Clear, 
+                       Cout, 
+                       Sum);
+
+    input A;
+    input B;
+    input Clear;
+   output Cout;
+   output Sum;
+   
+   wire XLXN_3;
+   wire XLXN_4;
+   wire XLXN_5;
+   wire XLXN_8;
+   
+   XOR2  XLXI_1 (.I0(XLXN_4), 
+                .I1(XLXN_3), 
+                .O(XLXN_5));
+   AND2  XLXI_3 (.I0(Clear), 
+                .I1(A), 
+                .O(XLXN_3));
+   AND2  XLXI_4 (.I0(B), 
+                .I1(Clear), 
+                .O(XLXN_4));
+   AND2  XLXI_5 (.I0(XLXN_4), 
+                .I1(XLXN_3), 
+                .O(XLXN_8));
+   AND2  XLXI_7 (.I0(XLXN_8), 
+                .I1(Clear), 
+                .O(Cout));
+   AND2  XLXI_8 (.I0(Clear), 
+                .I1(XLXN_5), 
+                .O(Sum));
+endmodule

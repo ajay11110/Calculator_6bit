@@ -1,0 +1,76 @@
+Running: /opt/Xilinx/14.7/ISE_DS/ISE/bin/lin64/unwrapped/fuse -intstyle ise -incremental -lib unisims_ver -lib unimacro_ver -lib xilinxcorelib_ver -lib secureip -o /home/ise/shared/tech_day/calculator2/Calculator_6_bit_isim_beh.exe -prj /home/ise/shared/tech_day/calculator2/Calculator_6_bit_beh.prj work.Calculator_6_bit work.glbl 
+ISim P.20131013 (signature 0xfbc00daa)
+Number of CPUs detected in this system: 1
+Turning on mult-threading, number of parallel sub-compilation jobs: 0 
+Determining compilation order of HDL files
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Mux_2x1.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Full_adder.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/halfAdder_clear.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Divider_unit.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Twos_complement_8_bit.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Mux_2_x_1_16bit.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/FullSubstractor.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Four_bit_2X1_Mux.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Divider_8_bit_block.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Add_3_logic.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Signed_to_unsigned_converter.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Mux_4x1_8bit.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Mux_4x1_1bit.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Mux_4x1_16_bit.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Multiplpier_8_bit.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Full8bitSubstractorClear.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Divider_8_bit.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Converter_8_bit_to_16_bit.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Converter_1_bit_to_8_bit.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Binary_to_BCD_Converter_8_bit.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Binary_to_BCD_converter_16_bit.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Adder_8_bit.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Calculator_6_bit.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/FourBitTo8BitConverter.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Twos_complement_6_bit.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/Twos_complement_converter.vf" into library work
+Analyzing Verilog file "/home/ise/shared/tech_day/calculator2/converter_6_bit_to_8_bit.vf" into library work
+Analyzing Verilog file "/opt/Xilinx/14.7/ISE_DS/ISE//verilog/src/glbl.v" into library work
+Starting static elaboration
+Completed static elaboration
+Fuse Memory Usage: 97444 KB
+Fuse CPU Usage: 1590 ms
+Compiling module AND2
+Compiling module OR2
+Compiling module INV
+Compiling module Mux_2x1_MUSER_Calculator_6_bit
+Compiling module Four_bit_2X1_Mux_MUSER_Calculato...
+Compiling module XOR2
+Compiling module FullSubstractor_MUSER_Calculator...
+Compiling module GND
+Compiling module Full8bitSubstractorClear_MUSER_C...
+Compiling module Full_adder_MUSER_Calculator_6_bi...
+Compiling module Adder_8_bit_MUSER_Calculator_6_b...
+Compiling module Multiplpier_8_bit_MUSER_Calculat...
+Compiling module Divider_unit_MUSER_Calculator_6_...
+Compiling module VCC
+Compiling module Divider_8_bit_block_MUSER_Calcul...
+Compiling module Divider_8_bit_MUSER_Calculator_6...
+Compiling module BUF
+Compiling module Converter_1_bit_to_8_bit_MUSER_C...
+Compiling module Mux_4x1_8bit_MUSER_Calculator_6_...
+Compiling module Mux_2_x_1_16bit_MUSER_Calculator...
+Compiling module Mux_4x1_16_bit_MUSER_Calculator_...
+Compiling module Mux_4x1_1bit_MUSER_Calculator_6_...
+Compiling module halfAdder_clear_MUSER_Calculator...
+Compiling module Twos_complement_8_bit_MUSER_Calc...
+Compiling module Signed_to_unsigned_converter_MUS...
+Compiling module Converter_8_bit_to_16_bit_MUSER_...
+Compiling module converter_6_bit_to_8_bit_MUSER_C...
+Compiling module Twos_complement_6_bit_MUSER_Calc...
+Compiling module Add_3_logic_MUSER_Calculator_6_b...
+Compiling module Binary_to_BCD_converter_16_bit_M...
+Compiling module Binary_to_BCD_Converter_8_bit_MU...
+Compiling module Calculator_6_bit
+Compiling module glbl
+Time Resolution for simulation is 1ps.
+Compiled 33 Verilog Units
+Built simulation executable /home/ise/shared/tech_day/calculator2/Calculator_6_bit_isim_beh.exe
+Fuse Memory Usage: 100596 KB
+Fuse CPU Usage: 2080 ms
+GCC CPU Usage: 1610 ms

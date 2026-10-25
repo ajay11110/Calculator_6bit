@@ -1,0 +1,1 @@
+sch2sym -intstyle ise -family artix7 -w -refsym Divider_8_bit /home/ise/shared/tech_day/calculator2/Divider_8_bit.sch /home/ise/shared/tech_day/calculator2/Divider_8_bit.sym 

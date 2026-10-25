@@ -1,0 +1,1 @@
+sch2sym -intstyle ise -family artix7 -w -refsym Binary_to_BCD_Converter_8_bit /home/ise/shared/tech_day/calculator2/Binary_to_BCD_Converter_8_bit.sch /home/ise/shared/tech_day/calculator2/Binary_to_BCD_Converter_8_bit.sym 

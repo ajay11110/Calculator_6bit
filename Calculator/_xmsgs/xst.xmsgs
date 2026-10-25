@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- IMPORTANT: This is an internal file that has been generated
+     by the Xilinx ISE software.  Any direct editing or
+     changes made to this file may result in unpredictable
+     behavior or data corruption.  It is strongly advised that
+     users do not edit the contents of this file. -->
+<messages>
+<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">/home/ise/shared/tech_day/calculator2/Calculator_7_bit.vf</arg>&quot; line <arg fmt="%s" index="2">3814</arg>: Output port &lt;<arg fmt="%s" index="3">Sign</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">XLXI_52</arg>&gt; is unconnected or connected to loadless signal.
+</msg>
+
+<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">/home/ise/shared/tech_day/calculator2/Calculator_7_bit.vf</arg>&quot; line <arg fmt="%s" index="2">2027</arg>: Output port &lt;<arg fmt="%s" index="3">R</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">XLXI_8</arg>&gt; is unconnected or connected to loadless signal.
+</msg>
+
+<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">/home/ise/shared/tech_day/calculator2/Calculator_7_bit.vf</arg>&quot; line <arg fmt="%s" index="2">1387</arg>: Output port &lt;<arg fmt="%s" index="3">Cout</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">XLXI_1</arg>&gt; is unconnected or connected to loadless signal.
+</msg>
+
+<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">/home/ise/shared/tech_day/calculator2/Calculator_7_bit.vf</arg>&quot; line <arg fmt="%s" index="2">1051</arg>: Output port &lt;<arg fmt="%s" index="3">Cout</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">XLXI_1</arg>&gt; is unconnected or connected to loadless signal.
+</msg>
+
+<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">/home/ise/shared/tech_day/calculator2/Calculator_7_bit.vf</arg>&quot; line <arg fmt="%s" index="2">689</arg>: Output port &lt;<arg fmt="%s" index="3">B0</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">XLXI_37</arg>&gt; is unconnected or connected to loadless signal.
+</msg>
+
+<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">/home/ise/shared/tech_day/calculator2/Calculator_7_bit.vf</arg>&quot; line <arg fmt="%s" index="2">721</arg>: Output port &lt;<arg fmt="%s" index="3">B0</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">XLXI_41</arg>&gt; is unconnected or connected to loadless signal.
+</msg>
+
+<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">/home/ise/shared/tech_day/calculator2/Calculator_7_bit.vf</arg>&quot; line <arg fmt="%s" index="2">753</arg>: Output port &lt;<arg fmt="%s" index="3">B0</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">XLXI_45</arg>&gt; is unconnected or connected to loadless signal.
+</msg>
+
+<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">/home/ise/shared/tech_day/calculator2/Calculator_7_bit.vf</arg>&quot; line <arg fmt="%s" index="2">785</arg>: Output port &lt;<arg fmt="%s" index="3">B0</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">XLXI_49</arg>&gt; is unconnected or connected to loadless signal.
+</msg>
+
+<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">/home/ise/shared/tech_day/calculator2/Calculator_7_bit.vf</arg>&quot; line <arg fmt="%s" index="2">817</arg>: Output port &lt;<arg fmt="%s" index="3">B0</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">XLXI_53</arg>&gt; is unconnected or connected to loadless signal.
+</msg>
+
+<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">/home/ise/shared/tech_day/calculator2/Calculator_7_bit.vf</arg>&quot; line <arg fmt="%s" index="2">849</arg>: Output port &lt;<arg fmt="%s" index="3">B0</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">XLXI_57</arg>&gt; is unconnected or connected to loadless signal.
+</msg>
+
+<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">/home/ise/shared/tech_day/calculator2/Calculator_7_bit.vf</arg>&quot; line <arg fmt="%s" index="2">881</arg>: Output port &lt;<arg fmt="%s" index="3">B0</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">XLXI_61</arg>&gt; is unconnected or connected to loadless signal.
+</msg>
+
+<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">/home/ise/shared/tech_day/calculator2/Calculator_7_bit.vf</arg>&quot; line <arg fmt="%s" index="2">913</arg>: Output port &lt;<arg fmt="%s" index="3">B0</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">XLXI_65</arg>&gt; is unconnected or connected to loadless signal.
+</msg>
+
+<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">/home/ise/shared/tech_day/calculator2/Calculator_7_bit.vf</arg>&quot; line <arg fmt="%s" index="2">945</arg>: Output port &lt;<arg fmt="%s" index="3">B0</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">XLXI_69</arg>&gt; is unconnected or connected to loadless signal.
+</msg>
+
+<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">/home/ise/shared/tech_day/calculator2/Calculator_7_bit.vf</arg>&quot; line <arg fmt="%s" index="2">241</arg>: Output port &lt;<arg fmt="%s" index="3">B0</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">XLXI_30</arg>&gt; is unconnected or connected to loadless signal.
+</msg>
+
+<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">/home/ise/shared/tech_day/calculator2/Calculator_7_bit.vf</arg>&quot; line <arg fmt="%s" index="2">257</arg>: Output port &lt;<arg fmt="%s" index="3">B0</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">XLXI_32</arg>&gt; is unconnected or connected to loadless signal.
+</msg>
+
+<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">/home/ise/shared/tech_day/calculator2/Calculator_7_bit.vf</arg>&quot; line <arg fmt="%s" index="2">273</arg>: Output port &lt;<arg fmt="%s" index="3">B0</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">XLXI_35</arg>&gt; is unconnected or connected to loadless signal.
+</msg>
+
+</messages>
+

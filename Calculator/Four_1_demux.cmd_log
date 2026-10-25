@@ -1,0 +1,1 @@
+sch2sym -intstyle ise -family artix7 -w -refsym Four_1_demux /home/ise/shared/tech_day/calculator2/Four_1_demux.sch /home/ise/shared/tech_day/calculator2/Four_1_demux.sym 

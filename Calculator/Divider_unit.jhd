@@ -1,0 +1,5 @@
+MODULE Divider_unit
+	SUBMODULE Full_adder
+		INSTANCE XLXI_2
+	SUBMODULE Mux_2x1
+		INSTANCE XLXI_4

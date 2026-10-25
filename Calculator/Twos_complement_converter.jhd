@@ -1,0 +1,17 @@
+MODULE Twos_complement_converter
+	SUBMODULE halfAdder_clear
+		INSTANCE XLXI_27
+	SUBMODULE halfAdder_clear
+		INSTANCE XLXI_28
+	SUBMODULE halfAdder_clear
+		INSTANCE XLXI_29
+	SUBMODULE halfAdder_clear
+		INSTANCE XLXI_30
+	SUBMODULE halfAdder_clear
+		INSTANCE XLXI_31
+	SUBMODULE halfAdder_clear
+		INSTANCE XLXI_32
+	SUBMODULE halfAdder_clear
+		INSTANCE XLXI_33
+	SUBMODULE halfAdder_clear
+		INSTANCE XLXI_34

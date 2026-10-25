@@ -1,0 +1,10 @@
+Command line:
+   Multiplpier_8_bit_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  45234
+
+Sun Oct 25 02:53:37 2026
+
+
+ Elaboration Time: 0.12 sec

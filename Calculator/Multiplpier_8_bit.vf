@@ -1,0 +1,870 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : Multiplpier_8_bit.vf
+// /___/   /\     Timestamp : 10/25/2026 02:53:05
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family artix7 -verilog /home/ise/shared/tech_day/calculator2/Multiplpier_8_bit.vf -w /home/ise/shared/tech_day/calculator2/Multiplpier_8_bit.sch
+//Design Name: Multiplpier_8_bit
+//Device: artix7
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module Full_adder_MUSER_Multiplpier_8_bit(A, 
+                                          B, 
+                                          Cin, 
+                                          Clear, 
+                                          Cout, 
+                                          Sum);
+
+    input A;
+    input B;
+    input Cin;
+    input Clear;
+   output Cout;
+   output Sum;
+   
+   wire XLXN_2;
+   wire XLXN_9;
+   wire XLXN_13;
+   wire XLXN_15;
+   wire XLXN_17;
+   wire XLXN_20;
+   wire XLXN_21;
+   wire XLXN_22;
+   wire XLXN_55;
+   wire XLXN_57;
+   
+   XOR2  XLXI_1 (.I0(XLXN_9), 
+                .I1(XLXN_17), 
+                .O(XLXN_2));
+   XOR2  XLXI_2 (.I0(XLXN_15), 
+                .I1(XLXN_2), 
+                .O(XLXN_13));
+   AND2  XLXI_3 (.I0(XLXN_17), 
+                .I1(XLXN_9), 
+                .O(XLXN_55));
+   AND2  XLXI_4 (.I0(XLXN_17), 
+                .I1(XLXN_15), 
+                .O(XLXN_57));
+   AND2  XLXI_5 (.I0(Clear), 
+                .I1(A), 
+                .O(XLXN_17));
+   AND2  XLXI_6 (.I0(B), 
+                .I1(Clear), 
+                .O(XLXN_9));
+   AND2  XLXI_7 (.I0(Cin), 
+                .I1(Clear), 
+                .O(XLXN_15));
+   AND2  XLXI_8 (.I0(XLXN_9), 
+                .I1(XLXN_15), 
+                .O(XLXN_20));
+   AND2  XLXI_9 (.I0(Clear), 
+                .I1(XLXN_13), 
+                .O(Sum));
+   AND2  XLXI_10 (.I0(XLXN_22), 
+                 .I1(Clear), 
+                 .O(Cout));
+   OR2  XLXI_11 (.I0(XLXN_57), 
+                .I1(XLXN_55), 
+                .O(XLXN_21));
+   OR2  XLXI_12 (.I0(XLXN_20), 
+                .I1(XLXN_21), 
+                .O(XLXN_22));
+endmodule
+`timescale 1ns / 1ps
+
+module Multiplpier_8_bit(A, 
+                         B, 
+                         Clear, 
+                         P);
+
+    input [7:0] A;
+    input [7:0] B;
+    input Clear;
+   output [15:0] P;
+   
+   wire XLXN_103;
+   wire XLXN_105;
+   wire XLXN_111;
+   wire XLXN_266;
+   wire XLXN_520;
+   wire XLXN_523;
+   wire XLXN_527;
+   wire XLXN_528;
+   wire XLXN_530;
+   wire XLXN_531;
+   wire XLXN_535;
+   wire XLXN_545;
+   wire XLXN_548;
+   wire XLXN_551;
+   wire XLXN_557;
+   wire XLXN_745;
+   wire XLXN_751;
+   wire XLXN_959;
+   wire XLXN_964;
+   wire XLXN_972;
+   wire XLXN_973;
+   wire XLXN_975;
+   wire XLXN_978;
+   wire XLXN_979;
+   wire XLXN_981;
+   wire XLXN_982;
+   wire XLXN_983;
+   wire XLXN_985;
+   wire XLXN_986;
+   wire XLXN_987;
+   wire XLXN_988;
+   wire XLXN_990;
+   wire XLXN_991;
+   wire XLXN_992;
+   wire XLXN_993;
+   wire XLXN_998;
+   wire XLXN_999;
+   wire XLXN_1000;
+   wire XLXN_1001;
+   wire XLXN_1002;
+   wire XLXN_1003;
+   wire XLXN_1005;
+   wire XLXN_1006;
+   wire XLXN_1007;
+   wire XLXN_1010;
+   wire XLXN_1055;
+   wire XLXN_1056;
+   wire XLXN_1057;
+   wire XLXN_1058;
+   wire XLXN_1059;
+   wire XLXN_1060;
+   wire XLXN_1061;
+   wire XLXN_1062;
+   wire XLXN_1063;
+   wire XLXN_1064;
+   wire XLXN_1065;
+   wire XLXN_1066;
+   wire XLXN_1067;
+   wire XLXN_1068;
+   wire XLXN_1069;
+   wire XLXN_1070;
+   wire XLXN_1071;
+   wire XLXN_1072;
+   wire XLXN_1074;
+   wire XLXN_1075;
+   wire XLXN_1076;
+   wire XLXN_1077;
+   wire XLXN_1078;
+   wire XLXN_1079;
+   wire XLXN_1080;
+   wire XLXN_1082;
+   wire XLXN_1083;
+   wire XLXN_1085;
+   wire XLXN_1088;
+   wire XLXN_1089;
+   wire XLXN_1090;
+   wire XLXN_1091;
+   wire XLXN_1093;
+   wire XLXN_1094;
+   wire XLXN_1095;
+   wire XLXN_1096;
+   wire XLXN_1097;
+   wire XLXN_1098;
+   wire XLXN_1104;
+   wire XLXN_1110;
+   wire XLXN_1112;
+   wire XLXN_1113;
+   wire XLXN_1116;
+   wire XLXN_1118;
+   wire XLXN_1119;
+   wire XLXN_1120;
+   wire XLXN_1121;
+   wire XLXN_1124;
+   wire XLXN_1126;
+   wire XLXN_1127;
+   wire XLXN_1128;
+   wire XLXN_1129;
+   wire XLXN_1130;
+   wire XLXN_1131;
+   wire XLXN_1133;
+   wire XLXN_1134;
+   wire XLXN_1135;
+   wire XLXN_1136;
+   wire XLXN_1137;
+   wire XLXN_1138;
+   wire XLXN_1139;
+   wire XLXN_1140;
+   wire XLXN_1141;
+   wire XLXN_1142;
+   wire XLXN_1143;
+   wire XLXN_1144;
+   wire XLXN_1145;
+   wire XLXN_1146;
+   wire XLXN_1147;
+   wire XLXN_1149;
+   wire XLXN_1151;
+   wire XLXN_1152;
+   wire XLXN_1155;
+   wire XLXN_1157;
+   wire XLXN_1158;
+   wire XLXN_1159;
+   wire XLXN_1160;
+   wire XLXN_1161;
+   wire XLXN_1163;
+   wire XLXN_2289;
+   wire XLXN_2293;
+   wire XLXN_2294;
+   wire XLXN_2295;
+   wire XLXN_2299;
+   wire XLXN_2300;
+   wire XLXN_2301;
+   wire XLXN_2302;
+   wire XLXN_2307;
+   wire XLXN_2308;
+   wire XLXN_2309;
+   wire XLXN_2315;
+   wire XLXN_2320;
+   wire XLXN_2324;
+   wire XLXN_2325;
+   wire XLXN_2329;
+   wire XLXN_2330;
+   wire XLXN_2331;
+   wire XLXN_2334;
+   wire XLXN_2335;
+   wire XLXN_2339;
+   wire XLXN_2345;
+   wire XLXN_2349;
+   wire XLXN_2497;
+   wire XLXN_2522;
+   wire XLXN_2596;
+   wire XLXN_2597;
+   wire XLXN_2606;
+   wire XLXN_2615;
+   wire XLXN_2620;
+   wire XLXN_2623;
+   wire XLXN_2626;
+   wire XLXN_2632;
+   wire XLXN_2633;
+   wire XLXN_2634;
+   wire XLXN_2636;
+   wire XLXN_2638;
+   wire XLXN_2639;
+   wire XLXN_2642;
+   wire XLXN_2653;
+   wire XLXN_2669;
+   wire XLXN_2703;
+   wire XLXN_2706;
+   wire XLXN_2711;
+   wire XLXN_2732;
+   wire XLXN_2734;
+   wire XLXN_2746;
+   wire XLXN_2747;
+   wire XLXN_2754;
+   wire XLXN_2755;
+   wire XLXN_2756;
+   wire XLXN_2760;
+   wire XLXN_2761;
+   wire XLXN_2847;
+   wire XLXN_2848;
+   wire XLXN_2867;
+   wire XLXN_2868;
+   wire XLXN_2869;
+   
+   AND2  XLXI_17 (.I0(A[7]), 
+                 .I1(Clear), 
+                 .O(XLXN_2349));
+   AND2  XLXI_18 (.I0(Clear), 
+                 .I1(B[7]), 
+                 .O(XLXN_531));
+   AND2  XLXI_19 (.I0(A[6]), 
+                 .I1(Clear), 
+                 .O(XLXN_103));
+   AND2  XLXI_20 (.I0(Clear), 
+                 .I1(B[5]), 
+                 .O(XLXN_528));
+   AND2  XLXI_21 (.I0(A[5]), 
+                 .I1(Clear), 
+                 .O(XLXN_105));
+   AND2  XLXI_22 (.I0(Clear), 
+                 .I1(B[6]), 
+                 .O(XLXN_530));
+   AND2  XLXI_23 (.I0(A[4]), 
+                 .I1(Clear), 
+                 .O(XLXN_545));
+   AND2  XLXI_24 (.I0(Clear), 
+                 .I1(B[4]), 
+                 .O(XLXN_527));
+   AND2  XLXI_25 (.I0(A[3]), 
+                 .I1(Clear), 
+                 .O(XLXN_551));
+   AND2  XLXI_27 (.I0(A[2]), 
+                 .I1(Clear), 
+                 .O(XLXN_111));
+   AND2  XLXI_28 (.I0(Clear), 
+                 .I1(B[2]), 
+                 .O(XLXN_523));
+   AND2  XLXI_29 (.I0(A[1]), 
+                 .I1(Clear), 
+                 .O(XLXN_548));
+   AND2  XLXI_30 (.I0(Clear), 
+                 .I1(B[1]), 
+                 .O(XLXN_520));
+   AND2  XLXI_31 (.I0(A[0]), 
+                 .I1(Clear), 
+                 .O(XLXN_557));
+   AND2  XLXI_32 (.I0(Clear), 
+                 .I1(B[0]), 
+                 .O(XLXN_266));
+   AND2  XLXI_138 (.I0(XLXN_266), 
+                  .I1(XLXN_557), 
+                  .O(XLXN_745));
+   AND2  XLXI_139 (.I0(XLXN_266), 
+                  .I1(XLXN_548), 
+                  .O(XLXN_2869));
+   AND2  XLXI_140 (.I0(XLXN_266), 
+                  .I1(XLXN_111), 
+                  .O(XLXN_2329));
+   AND2  XLXI_141 (.I0(XLXN_266), 
+                  .I1(XLXN_551), 
+                  .O(XLXN_2330));
+   AND2  XLXI_142 (.I0(XLXN_266), 
+                  .I1(XLXN_545), 
+                  .O(XLXN_2331));
+   AND2  XLXI_143 (.I0(XLXN_266), 
+                  .I1(XLXN_105), 
+                  .O(XLXN_2522));
+   AND2  XLXI_144 (.I0(XLXN_266), 
+                  .I1(XLXN_103), 
+                  .O(XLXN_751));
+   AND2  XLXI_145 (.I0(XLXN_266), 
+                  .I1(XLXN_2349), 
+                  .O(XLXN_2345));
+   AND2  XLXI_146 (.I0(XLXN_520), 
+                  .I1(XLXN_2349), 
+                  .O(XLXN_2634));
+   AND2  XLXI_147 (.I0(XLXN_520), 
+                  .I1(XLXN_103), 
+                  .O(XLXN_2633));
+   AND2  XLXI_148 (.I0(XLXN_520), 
+                  .I1(XLXN_105), 
+                  .O(XLXN_2632));
+   AND2  XLXI_149 (.I0(XLXN_520), 
+                  .I1(XLXN_545), 
+                  .O(XLXN_2339));
+   AND2  XLXI_150 (.I0(XLXN_520), 
+                  .I1(XLXN_111), 
+                  .O(XLXN_2597));
+   AND2  XLXI_151 (.I0(XLXN_520), 
+                  .I1(XLXN_551), 
+                  .O(XLXN_2596));
+   AND2  XLXI_152 (.I0(XLXN_520), 
+                  .I1(XLXN_557), 
+                  .O(XLXN_2335));
+   AND2  XLXI_153 (.I0(XLXN_520), 
+                  .I1(XLXN_548), 
+                  .O(XLXN_2497));
+   AND2  XLXI_154 (.I0(XLXN_523), 
+                  .I1(XLXN_2349), 
+                  .O(XLXN_2623));
+   AND2  XLXI_155 (.I0(XLXN_523), 
+                  .I1(XLXN_103), 
+                  .O(XLXN_2636));
+   AND2  XLXI_156 (.I0(XLXN_523), 
+                  .I1(XLXN_105), 
+                  .O(XLXN_964));
+   AND2  XLXI_157 (.I0(XLXN_523), 
+                  .I1(XLXN_545), 
+                  .O(XLXN_2620));
+   AND2  XLXI_158 (.I0(XLXN_523), 
+                  .I1(XLXN_111), 
+                  .O(XLXN_2615));
+   AND2  XLXI_159 (.I0(XLXN_523), 
+                  .I1(XLXN_551), 
+                  .O(XLXN_2669));
+   AND2  XLXI_160 (.I0(XLXN_523), 
+                  .I1(XLXN_557), 
+                  .O(XLXN_959));
+   AND2  XLXI_161 (.I0(XLXN_523), 
+                  .I1(XLXN_548), 
+                  .O(XLXN_2606));
+   AND2  XLXI_162 (.I0(XLXN_535), 
+                  .I1(XLXN_2349), 
+                  .O(XLXN_2638));
+   AND2  XLXI_163 (.I0(XLXN_535), 
+                  .I1(XLXN_103), 
+                  .O(XLXN_2639));
+   AND2  XLXI_164 (.I0(XLXN_535), 
+                  .I1(XLXN_105), 
+                  .O(XLXN_975));
+   AND2  XLXI_165 (.I0(XLXN_535), 
+                  .I1(XLXN_545), 
+                  .O(XLXN_2732));
+   AND2  XLXI_166 (.I0(XLXN_535), 
+                  .I1(XLXN_111), 
+                  .O(XLXN_972));
+   AND2  XLXI_167 (.I0(XLXN_535), 
+                  .I1(XLXN_551), 
+                  .O(XLXN_973));
+   AND2  XLXI_168 (.I0(XLXN_535), 
+                  .I1(XLXN_557), 
+                  .O(XLXN_2334));
+   AND2  XLXI_169 (.I0(XLXN_535), 
+                  .I1(XLXN_548), 
+                  .O(XLXN_2626));
+   AND2  XLXI_179 (.I0(XLXN_527), 
+                  .I1(XLXN_2349), 
+                  .O(XLXN_985));
+   AND2  XLXI_180 (.I0(XLXN_527), 
+                  .I1(XLXN_103), 
+                  .O(XLXN_2711));
+   AND2  XLXI_181 (.I0(XLXN_527), 
+                  .I1(XLXN_105), 
+                  .O(XLXN_983));
+   AND2  XLXI_182 (.I0(XLXN_527), 
+                  .I1(XLXN_545), 
+                  .O(XLXN_982));
+   AND2  XLXI_183 (.I0(XLXN_527), 
+                  .I1(XLXN_111), 
+                  .O(XLXN_2734));
+   AND2  XLXI_184 (.I0(XLXN_527), 
+                  .I1(XLXN_551), 
+                  .O(XLXN_981));
+   AND2  XLXI_185 (.I0(XLXN_527), 
+                  .I1(XLXN_557), 
+                  .O(XLXN_978));
+   AND2  XLXI_186 (.I0(XLXN_527), 
+                  .I1(XLXN_548), 
+                  .O(XLXN_979));
+   AND2  XLXI_187 (.I0(XLXN_528), 
+                  .I1(XLXN_2349), 
+                  .O(XLXN_993));
+   AND2  XLXI_188 (.I0(XLXN_528), 
+                  .I1(XLXN_103), 
+                  .O(XLXN_992));
+   AND2  XLXI_189 (.I0(XLXN_528), 
+                  .I1(XLXN_105), 
+                  .O(XLXN_991));
+   AND2  XLXI_190 (.I0(XLXN_528), 
+                  .I1(XLXN_545), 
+                  .O(XLXN_990));
+   AND2  XLXI_191 (.I0(XLXN_528), 
+                  .I1(XLXN_111), 
+                  .O(XLXN_988));
+   AND2  XLXI_192 (.I0(XLXN_528), 
+                  .I1(XLXN_551), 
+                  .O(XLXN_2747));
+   AND2  XLXI_193 (.I0(XLXN_528), 
+                  .I1(XLXN_557), 
+                  .O(XLXN_986));
+   AND2  XLXI_194 (.I0(XLXN_528), 
+                  .I1(XLXN_548), 
+                  .O(XLXN_987));
+   AND2  XLXI_550 (.I0(XLXN_530), 
+                  .I1(XLXN_2349), 
+                  .O(XLXN_1003));
+   AND2  XLXI_551 (.I0(XLXN_530), 
+                  .I1(XLXN_103), 
+                  .O(XLXN_1002));
+   AND2  XLXI_552 (.I0(XLXN_530), 
+                  .I1(XLXN_105), 
+                  .O(XLXN_1001));
+   AND2  XLXI_553 (.I0(XLXN_530), 
+                  .I1(XLXN_545), 
+                  .O(XLXN_1000));
+   AND2  XLXI_554 (.I0(XLXN_530), 
+                  .I1(XLXN_111), 
+                  .O(XLXN_998));
+   AND2  XLXI_555 (.I0(XLXN_530), 
+                  .I1(XLXN_551), 
+                  .O(XLXN_999));
+   AND2  XLXI_556 (.I0(XLXN_530), 
+                  .I1(XLXN_557), 
+                  .O(XLXN_2755));
+   AND2  XLXI_557 (.I0(XLXN_530), 
+                  .I1(XLXN_548), 
+                  .O(XLXN_2754));
+   AND2  XLXI_558 (.I0(XLXN_531), 
+                  .I1(XLXN_2349), 
+                  .O(XLXN_2653));
+   AND2  XLXI_559 (.I0(XLXN_531), 
+                  .I1(XLXN_103), 
+                  .O(XLXN_1010));
+   AND2  XLXI_560 (.I0(XLXN_531), 
+                  .I1(XLXN_105), 
+                  .O(XLXN_2761));
+   AND2  XLXI_561 (.I0(XLXN_531), 
+                  .I1(XLXN_545), 
+                  .O(XLXN_2760));
+   AND2  XLXI_562 (.I0(XLXN_531), 
+                  .I1(XLXN_111), 
+                  .O(XLXN_1006));
+   AND2  XLXI_563 (.I0(XLXN_531), 
+                  .I1(XLXN_551), 
+                  .O(XLXN_1007));
+   AND2  XLXI_564 (.I0(XLXN_531), 
+                  .I1(XLXN_557), 
+                  .O(XLXN_2756));
+   AND2  XLXI_565 (.I0(XLXN_531), 
+                  .I1(XLXN_548), 
+                  .O(XLXN_1005));
+   AND2  XLXI_566 (.I0(Clear), 
+                  .I1(B[3]), 
+                  .O(XLXN_535));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_991 (.A(XLXN_2638), 
+                                                .B(XLXN_2711), 
+                                                .Cin(XLXN_1151), 
+                                                .Clear(Clear), 
+                                                .Cout(XLXN_1137), 
+                                                .Sum(XLXN_1134));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_992 (.A(XLXN_1006), 
+                                                .B(XLXN_1124), 
+                                                .Cin(XLXN_1126), 
+                                                .Clear(Clear), 
+                                                .Cout(XLXN_1151), 
+                                                .Sum(XLXN_2302));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_993 (.A(XLXN_2623), 
+                                                .B(XLXN_2639), 
+                                                .Cin(XLXN_1152), 
+                                                .Clear(Clear), 
+                                                .Cout(XLXN_1127), 
+                                                .Sum(XLXN_1133));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_994 (.A(XLXN_998), 
+                                                .B(XLXN_1112), 
+                                                .Cin(XLXN_1110), 
+                                                .Clear(Clear), 
+                                                .Cout(XLXN_1121), 
+                                                .Sum(XLXN_1120));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_995 (.A(XLXN_2636), 
+                                                .B(XLXN_2634), 
+                                                .Cin(XLXN_1155), 
+                                                .Clear(Clear), 
+                                                .Cout(XLXN_1119), 
+                                                .Sum(XLXN_1113));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_996 (.A(XLXN_988), 
+                                                .B(XLXN_1089), 
+                                                .Cin(XLXN_1088), 
+                                                .Clear(Clear), 
+                                                .Cout(XLXN_1098), 
+                                                .Sum(XLXN_1097));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_997 (.A(XLXN_2633), 
+                                                .B(XLXN_2345), 
+                                                .Cin(XLXN_1157), 
+                                                .Clear(Clear), 
+                                                .Cout(XLXN_1096), 
+                                                .Sum(XLXN_1090));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_998 (.A(XLXN_2632), 
+                                                .B(XLXN_751), 
+                                                .Cin(XLXN_1158), 
+                                                .Clear(Clear), 
+                                                .Cout(XLXN_1077), 
+                                                .Sum(XLXN_1076));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_999 (.A(XLXN_986), 
+                                                .B(XLXN_1075), 
+                                                .Cin(XLXN_1074), 
+                                                .Clear(Clear), 
+                                                .Cout(XLXN_1158), 
+                                                .Sum(XLXN_2848));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1000 (.A(XLXN_2339), 
+                                                 .B(XLXN_2522), 
+                                                 .Cin(XLXN_1159), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1068), 
+                                                 .Sum(XLXN_1067));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1001 (.A(XLXN_2596), 
+                                                 .B(XLXN_2331), 
+                                                 .Cin(XLXN_1160), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1062), 
+                                                 .Sum(XLXN_1061));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1002 (.A(XLXN_2597), 
+                                                 .B(XLXN_2330), 
+                                                 .Cin(XLXN_1161), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1058), 
+                                                 .Sum(XLXN_1057));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1003 (.A(XLXN_2497), 
+                                                 .B(XLXN_2329), 
+                                                 .Cin(XLXN_1163), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1056), 
+                                                 .Sum(XLXN_1055));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1006 (.A(XLXN_2606), 
+                                                 .B(XLXN_1057), 
+                                                 .Cin(XLXN_1058), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1060), 
+                                                 .Sum(XLXN_1059));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1007 (.A(XLXN_2615), 
+                                                 .B(XLXN_1061), 
+                                                 .Cin(XLXN_1062), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1063), 
+                                                 .Sum(XLXN_1066));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1008 (.A(XLXN_2626), 
+                                                 .B(XLXN_1066), 
+                                                 .Cin(XLXN_1063), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1064), 
+                                                 .Sum(XLXN_1065));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1015 (.A(XLXN_2335), 
+                                                 .B(XLXN_2869), 
+                                                 .Cin(XLXN_2324), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1163), 
+                                                 .Sum(XLXN_2289));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1016 (.A(XLXN_959), 
+                                                 .B(XLXN_1055), 
+                                                 .Cin(XLXN_1056), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1161), 
+                                                 .Sum(XLXN_2293));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1017 (.A(XLXN_2334), 
+                                                 .B(XLXN_1059), 
+                                                 .Cin(XLXN_1060), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1160), 
+                                                 .Sum(XLXN_2294));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1018 (.A(XLXN_978), 
+                                                 .B(XLXN_1065), 
+                                                 .Cin(XLXN_1064), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1159), 
+                                                 .Sum(XLXN_2295));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1019 (.A(XLXN_2620), 
+                                                 .B(XLXN_1076), 
+                                                 .Cin(XLXN_1077), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1078), 
+                                                 .Sum(XLXN_2703));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1020 (.A(XLXN_964), 
+                                                 .B(XLXN_1090), 
+                                                 .Cin(XLXN_1096), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1095), 
+                                                 .Sum(XLXN_1091));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1021 (.A(XLXN_2732), 
+                                                 .B(XLXN_1091), 
+                                                 .Cin(XLXN_1095), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1094), 
+                                                 .Sum(XLXN_1093));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1022 (.A(XLXN_981), 
+                                                 .B(XLXN_1093), 
+                                                 .Cin(XLXN_1094), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1088), 
+                                                 .Sum(XLXN_1089));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1023 (.A(XLXN_2754), 
+                                                 .B(XLXN_1097), 
+                                                 .Cin(XLXN_1098), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_2868), 
+                                                 .Sum(XLXN_1104));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1024 (.A(XLXN_2756), 
+                                                 .B(XLXN_1104), 
+                                                 .Cin(XLXN_2868), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1155), 
+                                                 .Sum(XLXN_2300));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1025 (.A(XLXN_975), 
+                                                 .B(XLXN_1113), 
+                                                 .Cin(XLXN_1119), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1118), 
+                                                 .Sum(XLXN_2642));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1026 (.A(XLXN_982), 
+                                                 .B(XLXN_2642), 
+                                                 .Cin(XLXN_1118), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_2746), 
+                                                 .Sum(XLXN_1116));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1027 (.A(XLXN_2747), 
+                                                 .B(XLXN_1116), 
+                                                 .Cin(XLXN_2746), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1110), 
+                                                 .Sum(XLXN_1112));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1028 (.A(XLXN_1005), 
+                                                 .B(XLXN_1120), 
+                                                 .Cin(XLXN_1121), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1152), 
+                                                 .Sum(XLXN_2301));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1029 (.A(XLXN_983), 
+                                                 .B(XLXN_1133), 
+                                                 .Cin(XLXN_1127), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1128), 
+                                                 .Sum(XLXN_1131));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1030 (.A(XLXN_990), 
+                                                 .B(XLXN_1131), 
+                                                 .Cin(XLXN_1128), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1129), 
+                                                 .Sum(XLXN_1130));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1031 (.A(XLXN_999), 
+                                                 .B(XLXN_1130), 
+                                                 .Cin(XLXN_1129), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1126), 
+                                                 .Sum(XLXN_1124));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1032 (.A(XLXN_991), 
+                                                 .B(XLXN_1134), 
+                                                 .Cin(XLXN_1137), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1138), 
+                                                 .Sum(XLXN_1135));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1033 (.A(XLXN_1000), 
+                                                 .B(XLXN_1135), 
+                                                 .Cin(XLXN_1138), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1139), 
+                                                 .Sum(XLXN_1136));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1034 (.A(XLXN_1007), 
+                                                 .B(XLXN_1136), 
+                                                 .Cin(XLXN_1139), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1149), 
+                                                 .Sum(XLXN_2307));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1035 (.A(XLXN_985), 
+                                                 .B(XLXN_992), 
+                                                 .Cin(XLXN_1149), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1142), 
+                                                 .Sum(XLXN_1140));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1036 (.A(XLXN_1001), 
+                                                 .B(XLXN_1140), 
+                                                 .Cin(XLXN_1142), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1143), 
+                                                 .Sum(XLXN_1141));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1037 (.A(XLXN_2760), 
+                                                 .B(XLXN_1141), 
+                                                 .Cin(XLXN_1143), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1147), 
+                                                 .Sum(XLXN_2308));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1038 (.A(XLXN_1002), 
+                                                 .B(XLXN_993), 
+                                                 .Cin(XLXN_1147), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1145), 
+                                                 .Sum(XLXN_1144));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1039 (.A(XLXN_2761), 
+                                                 .B(XLXN_1144), 
+                                                 .Cin(XLXN_1145), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1146), 
+                                                 .Sum(XLXN_2309));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1040 (.A(XLXN_1003), 
+                                                 .B(XLXN_1010), 
+                                                 .Cin(XLXN_1146), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_2315), 
+                                                 .Sum(XLXN_2320));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1041 (.A(XLXN_973), 
+                                                 .B(XLXN_2703), 
+                                                 .Cin(XLXN_1078), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1079), 
+                                                 .Sum(XLXN_2706));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1042 (.A(XLXN_2734), 
+                                                 .B(XLXN_2706), 
+                                                 .Cin(XLXN_1079), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1082), 
+                                                 .Sum(XLXN_1085));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1043 (.A(XLXN_987), 
+                                                 .B(XLXN_1085), 
+                                                 .Cin(XLXN_1082), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1080), 
+                                                 .Sum(XLXN_1083));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1044 (.A(XLXN_2755), 
+                                                 .B(XLXN_1083), 
+                                                 .Cin(XLXN_1080), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1157), 
+                                                 .Sum(XLXN_2299));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1045 (.A(XLXN_2669), 
+                                                 .B(XLXN_1067), 
+                                                 .Cin(XLXN_1068), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1069), 
+                                                 .Sum(XLXN_1070));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1046 (.A(XLXN_972), 
+                                                 .B(XLXN_1070), 
+                                                 .Cin(XLXN_1069), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1072), 
+                                                 .Sum(XLXN_1071));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1047 (.A(XLXN_979), 
+                                                 .B(XLXN_1071), 
+                                                 .Cin(XLXN_1072), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_1074), 
+                                                 .Sum(XLXN_1075));
+   Full_adder_MUSER_Multiplpier_8_bit  XLXI_1373 (.A(XLXN_2653), 
+                                                 .B(XLXN_2315), 
+                                                 .Cin(XLXN_2325), 
+                                                 .Clear(Clear), 
+                                                 .Cout(XLXN_2867), 
+                                                 .Sum(XLXN_2847));
+   GND  XLXI_1374 (.G(XLXN_2325));
+   GND  XLXI_1375 (.G(XLXN_2324));
+   AND2  XLXI_1377 (.I0(Clear), 
+                   .I1(XLXN_745), 
+                   .O(P[0]));
+   AND2  XLXI_1378 (.I0(Clear), 
+                   .I1(XLXN_2289), 
+                   .O(P[1]));
+   AND2  XLXI_1379 (.I0(Clear), 
+                   .I1(XLXN_2293), 
+                   .O(P[2]));
+   AND2  XLXI_1380 (.I0(Clear), 
+                   .I1(XLXN_2294), 
+                   .O(P[3]));
+   AND2  XLXI_1381 (.I0(Clear), 
+                   .I1(XLXN_2295), 
+                   .O(P[4]));
+   AND2  XLXI_1382 (.I0(Clear), 
+                   .I1(XLXN_2848), 
+                   .O(P[5]));
+   AND2  XLXI_1383 (.I0(Clear), 
+                   .I1(XLXN_2299), 
+                   .O(P[6]));
+   AND2  XLXI_1384 (.I0(Clear), 
+                   .I1(XLXN_2300), 
+                   .O(P[7]));
+   AND2  XLXI_1385 (.I0(Clear), 
+                   .I1(XLXN_2301), 
+                   .O(P[8]));
+   AND2  XLXI_1386 (.I0(Clear), 
+                   .I1(XLXN_2302), 
+                   .O(P[9]));
+   AND2  XLXI_1387 (.I0(Clear), 
+                   .I1(XLXN_2307), 
+                   .O(P[10]));
+   AND2  XLXI_1388 (.I0(Clear), 
+                   .I1(XLXN_2308), 
+                   .O(P[11]));
+   AND2  XLXI_1389 (.I0(Clear), 
+                   .I1(XLXN_2309), 
+                   .O(P[12]));
+   AND2  XLXI_1390 (.I0(Clear), 
+                   .I1(XLXN_2320), 
+                   .O(P[13]));
+   AND2  XLXI_1391 (.I0(Clear), 
+                   .I1(XLXN_2847), 
+                   .O(P[14]));
+   AND2  XLXI_1393 (.I0(Clear), 
+                   .I1(XLXN_2867), 
+                   .O(P[15]));
+endmodule

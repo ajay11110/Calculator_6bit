@@ -1,0 +1,82 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : converter_6_bit_to_8_bit.vf
+// /___/   /\     Timestamp : 10/23/2026 16:35:30
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family artix7 -verilog /home/ise/shared/tech_day/calculator2/converter_6_bit_to_8_bit.vf -w /home/ise/shared/tech_day/calculator2/converter_6_bit_to_8_bit.sch
+//Design Name: converter_6_bit_to_8_bit
+//Device: artix7
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module converter_6_bit_to_8_bit(Clear, 
+                                I, 
+                                O);
+
+    input Clear;
+    input [5:0] I;
+   output [7:0] O;
+   
+   wire XLXN_4;
+   wire XLXN_5;
+   wire XLXN_6;
+   wire XLXN_7;
+   wire XLXN_8;
+   wire XLXN_25;
+   wire XLXN_26;
+   wire XLXN_27;
+   wire XLXN_31;
+   
+   BUF  XLXI_1 (.I(XLXN_31), 
+               .O(XLXN_27));
+   BUF  XLXI_2 (.I(XLXN_31), 
+               .O(XLXN_26));
+   BUF  XLXI_3 (.I(I[5]), 
+               .O(XLXN_25));
+   BUF  XLXI_4 (.I(I[4]), 
+               .O(XLXN_8));
+   BUF  XLXI_5 (.I(I[3]), 
+               .O(XLXN_7));
+   BUF  XLXI_6 (.I(I[2]), 
+               .O(XLXN_6));
+   BUF  XLXI_7 (.I(I[1]), 
+               .O(XLXN_5));
+   BUF  XLXI_8 (.I(I[0]), 
+               .O(XLXN_4));
+   GND  XLXI_17 (.G(XLXN_31));
+   AND2  XLXI_27 (.I0(XLXN_27), 
+                 .I1(Clear), 
+                 .O(O[7]));
+   AND2  XLXI_28 (.I0(XLXN_26), 
+                 .I1(Clear), 
+                 .O(O[6]));
+   AND2  XLXI_29 (.I0(XLXN_25), 
+                 .I1(Clear), 
+                 .O(O[5]));
+   AND2  XLXI_30 (.I0(XLXN_8), 
+                 .I1(Clear), 
+                 .O(O[4]));
+   AND2  XLXI_31 (.I0(XLXN_7), 
+                 .I1(Clear), 
+                 .O(O[3]));
+   AND2  XLXI_32 (.I0(XLXN_6), 
+                 .I1(Clear), 
+                 .O(O[2]));
+   AND2  XLXI_33 (.I0(XLXN_5), 
+                 .I1(Clear), 
+                 .O(O[1]));
+   AND2  XLXI_34 (.I0(XLXN_4), 
+                 .I1(Clear), 
+                 .O(O[0]));
+endmodule

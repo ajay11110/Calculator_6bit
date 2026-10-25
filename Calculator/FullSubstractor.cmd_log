@@ -1,0 +1,1 @@
+sch2sym -intstyle ise -family artix7 -refsym FullSubstractor /home/ise/shared/tech_day/calculator2/FullSubstractor.sch /home/ise/shared/tech_day/calculator2/FullSubstractor.sym 

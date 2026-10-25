@@ -1,0 +1,82 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : Mux_4x1_1bit.vf
+// /___/   /\     Timestamp : 10/23/2026 06:30:50
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family artix7 -verilog /home/ise/shared/tech_day/calculator2/Mux_4x1_1bit.vf -w /home/ise/shared/tech_day/calculator2/Mux_4x1_1bit.sch
+//Design Name: Mux_4x1_1bit
+//Device: artix7
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module Mux_2x1_MUSER_Mux_4x1_1bit(A, 
+                                  B, 
+                                  S, 
+                                  Y);
+
+    input A;
+    input B;
+    input S;
+   output Y;
+   
+   wire XLXN_1;
+   wire XLXN_2;
+   wire XLXN_4;
+   
+   AND2  XLXI_1 (.I0(S), 
+                .I1(B), 
+                .O(XLXN_1));
+   AND2  XLXI_2 (.I0(XLXN_4), 
+                .I1(A), 
+                .O(XLXN_2));
+   OR2  XLXI_3 (.I0(XLXN_2), 
+               .I1(XLXN_1), 
+               .O(Y));
+   INV  XLXI_4 (.I(S), 
+               .O(XLXN_4));
+endmodule
+`timescale 1ns / 1ps
+
+module Mux_4x1_1bit(A, 
+                    B, 
+                    C, 
+                    D, 
+                    S0, 
+                    S1, 
+                    Y);
+
+    input A;
+    input B;
+    input C;
+    input D;
+    input S0;
+    input S1;
+   output Y;
+   
+   wire XLXN_1;
+   wire XLXN_2;
+   
+   Mux_2x1_MUSER_Mux_4x1_1bit  XLXI_1 (.A(A), 
+                                      .B(B), 
+                                      .S(S0), 
+                                      .Y(XLXN_1));
+   Mux_2x1_MUSER_Mux_4x1_1bit  XLXI_2 (.A(C), 
+                                      .B(D), 
+                                      .S(S0), 
+                                      .Y(XLXN_2));
+   Mux_2x1_MUSER_Mux_4x1_1bit  XLXI_3 (.A(XLXN_1), 
+                                      .B(XLXN_2), 
+                                      .S(S1), 
+                                      .Y(Y));
+endmodule

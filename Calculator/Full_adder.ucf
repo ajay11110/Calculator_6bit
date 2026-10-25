@@ -1,0 +1,18 @@
+
+# PlanAhead Generated physical constraints 
+
+NET "A" LOC = J15;
+NET "B" LOC = L16;
+NET "Cin" LOC = M13;
+NET "Clear" LOC = V10;
+NET "Sum" LOC = H17;
+NET "Cout" LOC = K15;
+
+# PlanAhead Generated IO constraints 
+
+NET "A" IOSTANDARD = LVCMOS33;
+NET "B" IOSTANDARD = LVCMOS33;
+NET "Cin" IOSTANDARD = LVCMOS33;
+NET "Clear" IOSTANDARD = LVCMOS33;
+NET "Cout" IOSTANDARD = LVCMOS33;
+NET "Sum" IOSTANDARD = LVCMOS33;

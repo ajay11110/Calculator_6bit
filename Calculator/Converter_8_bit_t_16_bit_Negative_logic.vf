@@ -1,0 +1,78 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : Converter_8_bit_t_16_bit_Negative_logic.vf
+// /___/   /\     Timestamp : 10/23/2026 15:36:56
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family artix7 -verilog /home/ise/shared/tech_day/calculator2/Converter_8_bit_t_16_bit_Negative_logic.vf -w /home/ise/shared/tech_day/calculator2/Converter_8_bit_t_16_bit_Negative_logic.sch
+//Design Name: Converter_8_bit_t_16_bit_Negative_logic
+//Device: artix7
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module Converter_8_bit_t_16_bit_Negative_logic(A, 
+                                               Y);
+
+    input [7:0] A;
+   output [15:0] Y;
+   
+   wire XLXN_9;
+   wire XLXN_10;
+   wire XLXN_11;
+   wire XLXN_12;
+   wire XLXN_13;
+   wire XLXN_14;
+   wire XLXN_15;
+   wire XLXN_46;
+   
+   BUF  XLXI_13 (.I(XLXN_9), 
+                .O(Y[15]));
+   BUF  XLXI_32 (.I(XLXN_10), 
+                .O(Y[14]));
+   BUF  XLXI_33 (.I(XLXN_11), 
+                .O(Y[13]));
+   BUF  XLXI_34 (.I(XLXN_12), 
+                .O(Y[12]));
+   BUF  XLXI_35 (.I(XLXN_13), 
+                .O(Y[11]));
+   BUF  XLXI_36 (.I(XLXN_14), 
+                .O(Y[10]));
+   BUF  XLXI_37 (.I(XLXN_15), 
+                .O(Y[9]));
+   BUF  XLXI_38 (.I(XLXN_46), 
+                .O(Y[8]));
+   BUF  XLXI_39 (.I(A[7]), 
+                .O(Y[7]));
+   BUF  XLXI_40 (.I(A[6]), 
+                .O(Y[6]));
+   BUF  XLXI_41 (.I(A[4]), 
+                .O(Y[4]));
+   BUF  XLXI_42 (.I(A[5]), 
+                .O(Y[5]));
+   BUF  XLXI_43 (.I(A[3]), 
+                .O(Y[3]));
+   BUF  XLXI_44 (.I(A[1]), 
+                .O(Y[1]));
+   BUF  XLXI_46 (.I(A[0]), 
+                .O(Y[0]));
+   BUF  XLXI_48 (.I(A[2]), 
+                .O(Y[2]));
+   VCC  XLXI_49 (.P(XLXN_9));
+   VCC  XLXI_50 (.P(XLXN_10));
+   VCC  XLXI_51 (.P(XLXN_11));
+   VCC  XLXI_52 (.P(XLXN_12));
+   VCC  XLXI_53 (.P(XLXN_13));
+   VCC  XLXI_54 (.P(XLXN_14));
+   VCC  XLXI_55 (.P(XLXN_15));
+   VCC  XLXI_56 (.P(XLXN_46));
+endmodule

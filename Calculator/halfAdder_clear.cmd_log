@@ -1,0 +1,1 @@
+sch2sym -intstyle ise -family artix7 -refsym halfAdder_clear /home/ise/shared/tech_day/calculator2/halfAdder_clear.sch /home/ise/shared/tech_day/calculator2/halfAdder_clear.sym 

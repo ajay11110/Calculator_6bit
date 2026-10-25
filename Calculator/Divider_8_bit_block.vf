@@ -1,0 +1,283 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : Divider_8_bit_block.vf
+// /___/   /\     Timestamp : 10/23/2026 15:36:52
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family artix7 -verilog /home/ise/shared/tech_day/calculator2/Divider_8_bit_block.vf -w /home/ise/shared/tech_day/calculator2/Divider_8_bit_block.sch
+//Design Name: Divider_8_bit_block
+//Device: artix7
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module Mux_2x1_MUSER_Divider_8_bit_block(A, 
+                                         B, 
+                                         S, 
+                                         Y);
+
+    input A;
+    input B;
+    input S;
+   output Y;
+   
+   wire XLXN_1;
+   wire XLXN_2;
+   wire XLXN_4;
+   
+   AND2  XLXI_1 (.I0(S), 
+                .I1(B), 
+                .O(XLXN_1));
+   AND2  XLXI_2 (.I0(XLXN_4), 
+                .I1(A), 
+                .O(XLXN_2));
+   OR2  XLXI_3 (.I0(XLXN_2), 
+               .I1(XLXN_1), 
+               .O(Y));
+   INV  XLXI_4 (.I(S), 
+               .O(XLXN_4));
+endmodule
+`timescale 1ns / 1ps
+
+module Full_adder_MUSER_Divider_8_bit_block(A, 
+                                            B, 
+                                            Cin, 
+                                            Clear, 
+                                            Cout, 
+                                            Sum);
+
+    input A;
+    input B;
+    input Cin;
+    input Clear;
+   output Cout;
+   output Sum;
+   
+   wire XLXN_2;
+   wire XLXN_9;
+   wire XLXN_13;
+   wire XLXN_15;
+   wire XLXN_17;
+   wire XLXN_20;
+   wire XLXN_21;
+   wire XLXN_22;
+   wire XLXN_55;
+   wire XLXN_57;
+   
+   XOR2  XLXI_1 (.I0(XLXN_9), 
+                .I1(XLXN_17), 
+                .O(XLXN_2));
+   XOR2  XLXI_2 (.I0(XLXN_15), 
+                .I1(XLXN_2), 
+                .O(XLXN_13));
+   AND2  XLXI_3 (.I0(XLXN_17), 
+                .I1(XLXN_9), 
+                .O(XLXN_55));
+   AND2  XLXI_4 (.I0(XLXN_17), 
+                .I1(XLXN_15), 
+                .O(XLXN_57));
+   AND2  XLXI_5 (.I0(Clear), 
+                .I1(A), 
+                .O(XLXN_17));
+   AND2  XLXI_6 (.I0(B), 
+                .I1(Clear), 
+                .O(XLXN_9));
+   AND2  XLXI_7 (.I0(Cin), 
+                .I1(Clear), 
+                .O(XLXN_15));
+   AND2  XLXI_8 (.I0(XLXN_9), 
+                .I1(XLXN_15), 
+                .O(XLXN_20));
+   AND2  XLXI_9 (.I0(Clear), 
+                .I1(XLXN_13), 
+                .O(Sum));
+   AND2  XLXI_10 (.I0(XLXN_22), 
+                 .I1(Clear), 
+                 .O(Cout));
+   OR2  XLXI_11 (.I0(XLXN_57), 
+                .I1(XLXN_55), 
+                .O(XLXN_21));
+   OR2  XLXI_12 (.I0(XLXN_20), 
+                .I1(XLXN_21), 
+                .O(XLXN_22));
+endmodule
+`timescale 1ns / 1ps
+
+module Divider_unit_MUSER_Divider_8_bit_block(A, 
+                                              B, 
+                                              Cin, 
+                                              Clear, 
+                                              S, 
+                                              Cout, 
+                                              R);
+
+    input A;
+    input B;
+    input Cin;
+    input Clear;
+    input S;
+   output Cout;
+   output R;
+   
+   wire XLXN_1;
+   wire XLXN_5;
+   
+   Full_adder_MUSER_Divider_8_bit_block  XLXI_2 (.A(A), 
+                                                .B(XLXN_1), 
+                                                .Cin(Cin), 
+                                                .Clear(Clear), 
+                                                .Cout(Cout), 
+                                                .Sum(XLXN_5));
+   INV  XLXI_3 (.I(B), 
+               .O(XLXN_1));
+   Mux_2x1_MUSER_Divider_8_bit_block  XLXI_4 (.A(A), 
+                                             .B(XLXN_5), 
+                                             .S(S), 
+                                             .Y(R));
+endmodule
+`timescale 1ns / 1ps
+
+module Divider_8_bit_block(Clear, 
+                           D, 
+                           d0, 
+                           d1, 
+                           d2, 
+                           d3, 
+                           d4, 
+                           d5, 
+                           d6, 
+                           d7, 
+                           r0, 
+                           r1, 
+                           r2, 
+                           r3, 
+                           r4, 
+                           r5, 
+                           r6, 
+                           r7, 
+                           Q, 
+                           RD0, 
+                           RD1, 
+                           RD2, 
+                           RD3, 
+                           RD4, 
+                           RD5, 
+                           RD6, 
+                           RD7);
+
+    input Clear;
+    input D;
+    input d0;
+    input d1;
+    input d2;
+    input d3;
+    input d4;
+    input d5;
+    input d6;
+    input d7;
+    input r0;
+    input r1;
+    input r2;
+    input r3;
+    input r4;
+    input r5;
+    input r6;
+    input r7;
+   output Q;
+   output RD0;
+   output RD1;
+   output RD2;
+   output RD3;
+   output RD4;
+   output RD5;
+   output RD6;
+   output RD7;
+   
+   wire XLXN_2;
+   wire XLXN_4;
+   wire XLXN_5;
+   wire XLXN_7;
+   wire XLXN_9;
+   wire XLXN_11;
+   wire XLXN_13;
+   wire XLXN_35;
+   wire XLXN_52;
+   wire XLXN_53;
+   wire Q_DUMMY;
+   
+   assign Q = Q_DUMMY;
+   Divider_unit_MUSER_Divider_8_bit_block  XLXI_1 (.A(r6), 
+                                                  .B(d7), 
+                                                  .Cin(XLXN_11), 
+                                                  .Clear(Clear), 
+                                                  .S(Q_DUMMY), 
+                                                  .Cout(XLXN_13), 
+                                                  .R(RD7));
+   Divider_unit_MUSER_Divider_8_bit_block  XLXI_2 (.A(r5), 
+                                                  .B(d6), 
+                                                  .Cin(XLXN_9), 
+                                                  .Clear(Clear), 
+                                                  .S(Q_DUMMY), 
+                                                  .Cout(XLXN_11), 
+                                                  .R(RD6));
+   Divider_unit_MUSER_Divider_8_bit_block  XLXI_3 (.A(r4), 
+                                                  .B(d5), 
+                                                  .Cin(XLXN_7), 
+                                                  .Clear(Clear), 
+                                                  .S(Q_DUMMY), 
+                                                  .Cout(XLXN_9), 
+                                                  .R(RD5));
+   Divider_unit_MUSER_Divider_8_bit_block  XLXI_4 (.A(r3), 
+                                                  .B(d4), 
+                                                  .Cin(XLXN_52), 
+                                                  .Clear(Clear), 
+                                                  .S(Q_DUMMY), 
+                                                  .Cout(XLXN_7), 
+                                                  .R(RD4));
+   Divider_unit_MUSER_Divider_8_bit_block  XLXI_5 (.A(r2), 
+                                                  .B(d3), 
+                                                  .Cin(XLXN_5), 
+                                                  .Clear(Clear), 
+                                                  .S(Q_DUMMY), 
+                                                  .Cout(XLXN_52), 
+                                                  .R(RD3));
+   Divider_unit_MUSER_Divider_8_bit_block  XLXI_6 (.A(r1), 
+                                                  .B(d2), 
+                                                  .Cin(XLXN_4), 
+                                                  .Clear(Clear), 
+                                                  .S(Q_DUMMY), 
+                                                  .Cout(XLXN_5), 
+                                                  .R(RD2));
+   Divider_unit_MUSER_Divider_8_bit_block  XLXI_7 (.A(r0), 
+                                                  .B(d1), 
+                                                  .Cin(XLXN_2), 
+                                                  .Clear(Clear), 
+                                                  .S(Q_DUMMY), 
+                                                  .Cout(XLXN_4), 
+                                                  .R(RD1));
+   Divider_unit_MUSER_Divider_8_bit_block  XLXI_8 (.A(r7), 
+                                                  .B(XLXN_35), 
+                                                  .Cin(XLXN_13), 
+                                                  .Clear(Clear), 
+                                                  .S(Q_DUMMY), 
+                                                  .Cout(Q_DUMMY), 
+                                                  .R());
+   Divider_unit_MUSER_Divider_8_bit_block  XLXI_9 (.A(D), 
+                                                  .B(d0), 
+                                                  .Cin(XLXN_53), 
+                                                  .Clear(Clear), 
+                                                  .S(Q_DUMMY), 
+                                                  .Cout(XLXN_2), 
+                                                  .R(RD0));
+   VCC  XLXI_10 (.P(XLXN_53));
+   GND  XLXI_11 (.G(XLXN_35));
+endmodule

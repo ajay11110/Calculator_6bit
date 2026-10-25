@@ -1,0 +1,2 @@
+sch2sym -intstyle ise -family artix7 -refsym FullAdderWithHalfAdder /home/ise/shared/tech_day/calculator2/FullAdderWithHalfAdder.sch /home/ise/shared/tech_day/calculator2/FullAdderWithHalfAdder.sym 
+sch2sym -intstyle ise -family artix7 -w -refsym FullAdderWithHalfAdder /home/ise/shared/tech_day/calculator2/FullAdderWithHalfAdder.sch /home/ise/shared/tech_day/calculator2/FullAdderWithHalfAdder.sym 

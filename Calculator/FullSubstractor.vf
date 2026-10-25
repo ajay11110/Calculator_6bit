@@ -1,0 +1,83 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : FullSubstractor.vf
+// /___/   /\     Timestamp : 10/23/2026 15:36:44
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family artix7 -verilog /home/ise/shared/tech_day/calculator2/FullSubstractor.vf -w /home/ise/shared/tech_day/calculator2/FullSubstractor.sch
+//Design Name: FullSubstractor
+//Device: artix7
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module FullSubstractor(A, 
+                       B, 
+                       Bin, 
+                       Clear, 
+                       Bout, 
+                       D);
+
+    input A;
+    input B;
+    input Bin;
+    input Clear;
+   output Bout;
+   output D;
+   
+   wire XLXN_2;
+   wire XLXN_4;
+   wire XLXN_6;
+   wire XLXN_14;
+   wire XLXN_17;
+   wire XLXN_18;
+   wire XLXN_19;
+   wire XLXN_20;
+   wire XLXN_21;
+   wire XLXN_53;
+   wire XLXN_111;
+   
+   XOR2  XLXI_1 (.I0(XLXN_111), 
+                .I1(XLXN_2), 
+                .O(XLXN_4));
+   XOR2  XLXI_2 (.I0(XLXN_20), 
+                .I1(XLXN_4), 
+                .O(XLXN_6));
+   AND2  XLXI_3 (.I0(Clear), 
+                .I1(A), 
+                .O(XLXN_2));
+   AND2  XLXI_6 (.I0(Clear), 
+                .I1(XLXN_6), 
+                .O(D));
+   AND2  XLXI_7 (.I0(XLXN_21), 
+                .I1(Clear), 
+                .O(Bout));
+   AND2  XLXI_8 (.I0(XLXN_111), 
+                .I1(XLXN_14), 
+                .O(XLXN_17));
+   AND2  XLXI_9 (.I0(XLXN_20), 
+                .I1(XLXN_19), 
+                .O(XLXN_18));
+   OR2  XLXI_10 (.I0(XLXN_17), 
+                .I1(XLXN_18), 
+                .O(XLXN_21));
+   INV  XLXI_11 (.I(XLXN_2), 
+                .O(XLXN_14));
+   INV  XLXI_12 (.I(XLXN_4), 
+                .O(XLXN_19));
+   AND2  XLXI_17 (.I0(Bin), 
+                 .I1(Clear), 
+                 .O(XLXN_20));
+   AND2  XLXI_45 (.I0(B), 
+                 .I1(Clear), 
+                 .O(XLXN_111));
+endmodule

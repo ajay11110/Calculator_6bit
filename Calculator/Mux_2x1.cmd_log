@@ -1,0 +1,6 @@
+sch2sym -intstyle ise -family artix7 -refsym Mux_2x1 /home/ise/shared/tech_day/calculator2/Mux_2x1.sch /home/ise/shared/tech_day/calculator2/Mux_2x1.sym 
+sch2sym -intstyle ise -family artix7 -refsym Mux_2x1 /home/ise/shared/tech_day/calculator2/Mux_2x1.sch /home/ise/shared/tech_day/calculator2/Mux_2x1.sym 
+sch2hdl -intstyle ise -family artix7 -verilog Mux_2x1_drc.vf -w /home/ise/shared/tech_day/calculator2/Mux_2x1.sch 
+sch2sym -intstyle ise -family artix7 -refsym Mux_2x1 /home/ise/shared/tech_day/calculator2/Mux_2x1.sch /home/ise/shared/tech_day/calculator2/Mux_2x1.sym 
+sch2sym -intstyle ise -family artix7 -refsym Mux_2x1 /home/ise/shared/tech_day/calculator2/Mux_2x1.sch /home/ise/shared/tech_day/calculator2/Mux_2x1.sym 
+sch2sym -intstyle ise -family artix7 -w -refsym Mux_2x1 /home/ise/shared/tech_day/calculator2/Mux_2x1.sch /home/ise/shared/tech_day/calculator2/Mux_2x1.sym 

@@ -1,0 +1,78 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : Converter_8_bit_to_16_bit.vf
+// /___/   /\     Timestamp : 10/23/2026 15:36:55
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family artix7 -verilog /home/ise/shared/tech_day/calculator2/Converter_8_bit_to_16_bit.vf -w /home/ise/shared/tech_day/calculator2/Converter_8_bit_to_16_bit.sch
+//Design Name: Converter_8_bit_to_16_bit
+//Device: artix7
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module Converter_8_bit_to_16_bit(A, 
+                                 Y);
+
+    input [7:0] A;
+   output [15:0] Y;
+   
+   wire XLXN_19;
+   wire XLXN_20;
+   wire XLXN_21;
+   wire XLXN_22;
+   wire XLXN_23;
+   wire XLXN_24;
+   wire XLXN_25;
+   wire XLXN_46;
+   
+   GND  XLXI_1 (.G(XLXN_25));
+   GND  XLXI_2 (.G(XLXN_24));
+   GND  XLXI_3 (.G(XLXN_23));
+   GND  XLXI_4 (.G(XLXN_22));
+   GND  XLXI_5 (.G(XLXN_21));
+   GND  XLXI_6 (.G(XLXN_20));
+   GND  XLXI_7 (.G(XLXN_19));
+   BUF  XLXI_24 (.I(XLXN_19), 
+                .O(Y[15]));
+   BUF  XLXI_32 (.I(XLXN_20), 
+                .O(Y[14]));
+   BUF  XLXI_33 (.I(XLXN_21), 
+                .O(Y[13]));
+   BUF  XLXI_34 (.I(XLXN_22), 
+                .O(Y[12]));
+   BUF  XLXI_35 (.I(XLXN_23), 
+                .O(Y[11]));
+   BUF  XLXI_36 (.I(XLXN_24), 
+                .O(Y[10]));
+   BUF  XLXI_37 (.I(XLXN_25), 
+                .O(Y[9]));
+   BUF  XLXI_38 (.I(XLXN_46), 
+                .O(Y[8]));
+   BUF  XLXI_39 (.I(A[7]), 
+                .O(Y[7]));
+   BUF  XLXI_40 (.I(A[6]), 
+                .O(Y[6]));
+   BUF  XLXI_41 (.I(A[4]), 
+                .O(Y[4]));
+   BUF  XLXI_42 (.I(A[5]), 
+                .O(Y[5]));
+   BUF  XLXI_43 (.I(A[3]), 
+                .O(Y[3]));
+   BUF  XLXI_44 (.I(A[1]), 
+                .O(Y[1]));
+   BUF  XLXI_46 (.I(A[0]), 
+                .O(Y[0]));
+   GND  XLXI_47 (.G(XLXN_46));
+   BUF  XLXI_48 (.I(A[2]), 
+                .O(Y[2]));
+endmodule

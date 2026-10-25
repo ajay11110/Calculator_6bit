@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="/home/ise/shared/tech_day/calculator2/halfAdder_clear_isim_beh.wdb" id="1" type="auto">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="halfAdder_clear" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <WVObjectSize size="9" />
+   <wvobject fp_name="/halfAdder_clear/A" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">A</obj_property>
+      <obj_property name="ObjectShortName">A</obj_property>
+   </wvobject>
+   <wvobject fp_name="/halfAdder_clear/B" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">B</obj_property>
+      <obj_property name="ObjectShortName">B</obj_property>
+   </wvobject>
+   <wvobject fp_name="/halfAdder_clear/Clear" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">Clear</obj_property>
+      <obj_property name="ObjectShortName">Clear</obj_property>
+   </wvobject>
+   <wvobject fp_name="/halfAdder_clear/Cout" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">Cout</obj_property>
+      <obj_property name="ObjectShortName">Cout</obj_property>
+   </wvobject>
+   <wvobject fp_name="/halfAdder_clear/Sum" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">Sum</obj_property>
+      <obj_property name="ObjectShortName">Sum</obj_property>
+   </wvobject>
+   <wvobject fp_name="/halfAdder_clear/XLXN_3" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_3</obj_property>
+      <obj_property name="ObjectShortName">XLXN_3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/halfAdder_clear/XLXN_4" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_4</obj_property>
+      <obj_property name="ObjectShortName">XLXN_4</obj_property>
+   </wvobject>
+   <wvobject fp_name="/halfAdder_clear/XLXN_5" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_5</obj_property>
+      <obj_property name="ObjectShortName">XLXN_5</obj_property>
+   </wvobject>
+   <wvobject fp_name="/halfAdder_clear/XLXN_8" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_8</obj_property>
+      <obj_property name="ObjectShortName">XLXN_8</obj_property>
+   </wvobject>
+</wave_config>

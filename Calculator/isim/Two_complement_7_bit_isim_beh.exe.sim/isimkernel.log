@@ -1,0 +1,28 @@
+Command line:
+   Two_complement_7_bit_isim_beh.exe
+     -simmode  gui
+     -simrunnum  1
+     -socket  34599
+
+Fri Oct 23 16:11:29 2026
+
+
+ Elaboration Time: 0.1 sec
+
+ Current Memory Usage: 217.285 Meg
+
+ Total Signals          : 323
+ Total Nets             : 95
+ Total Signal Drivers   : 79
+ Total Blocks           : 84
+ Total Primitive Blocks : 75
+ Total Processes        : 80
+ Total Traceable Variables  : 18
+ Total Scalar Nets and Variables : 175
+
+ Total Simulation Time: 0.12 sec
+
+ Current Memory Usage: 294.883 Meg
+
+Fri Oct 23 16:12:17 2026
+

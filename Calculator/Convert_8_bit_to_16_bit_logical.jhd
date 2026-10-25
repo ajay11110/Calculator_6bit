@@ -1,0 +1,7 @@
+MODULE Convert_8_bit_to_16_bit_logical
+	SUBMODULE Converter_8_bit_to_16_bit
+		INSTANCE XLXI_5
+	SUBMODULE Converter_8_bit_t_16_bit_Negative_logic
+		INSTANCE XLXI_6
+	SUBMODULE Mux_2_x_1_16bit
+		INSTANCE XLXI_4

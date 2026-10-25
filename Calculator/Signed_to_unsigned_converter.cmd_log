@@ -1,0 +1,1 @@
+sch2sym -intstyle ise -family artix7 -w -refsym Signed_to_unsigned_converter /home/ise/shared/tech_day/calculator2/Signed_to_unsigned_converter.sch /home/ise/shared/tech_day/calculator2/Signed_to_unsigned_converter.sym 

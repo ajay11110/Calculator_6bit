@@ -1,0 +1,1 @@
+sch2sym -intstyle ise -family artix7 -refsym FourBitTo8BitConverter /home/ise/shared/tech_day/calculator2/FourBitTo8BitConverter.sch /home/ise/shared/tech_day/calculator2/FourBitTo8BitConverter.sym 

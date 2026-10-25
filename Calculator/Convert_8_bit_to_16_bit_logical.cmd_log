@@ -1,0 +1,1 @@
+sch2sym -intstyle ise -family artix7 -w -refsym Convert_8_bit_to_16_bit_logical /home/ise/shared/tech_day/calculator2/Convert_8_bit_to_16_bit_logical.sch /home/ise/shared/tech_day/calculator2/Convert_8_bit_to_16_bit_logical.sym 

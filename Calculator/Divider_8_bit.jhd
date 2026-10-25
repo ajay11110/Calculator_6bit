@@ -1,0 +1,17 @@
+MODULE Divider_8_bit
+	SUBMODULE Divider_8_bit_block
+		INSTANCE XLXI_81
+	SUBMODULE Divider_8_bit_block
+		INSTANCE XLXI_82
+	SUBMODULE Divider_8_bit_block
+		INSTANCE XLXI_83
+	SUBMODULE Divider_8_bit_block
+		INSTANCE XLXI_84
+	SUBMODULE Divider_8_bit_block
+		INSTANCE XLXI_85
+	SUBMODULE Divider_8_bit_block
+		INSTANCE XLXI_86
+	SUBMODULE Divider_8_bit_block
+		INSTANCE XLXI_87
+	SUBMODULE Divider_8_bit_block
+		INSTANCE XLXI_88

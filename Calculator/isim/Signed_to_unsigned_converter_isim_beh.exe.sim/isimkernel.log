@@ -1,0 +1,28 @@
+Command line:
+   Signed_to_unsigned_converter_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  48323
+
+Sat Oct 24 01:44:54 2026
+
+
+ Elaboration Time: 0.38 sec
+
+ Current Memory Usage: 217.559 Meg
+
+ Total Signals          : 476
+ Total Nets             : 128
+ Total Signal Drivers   : 111
+ Total Blocks           : 126
+ Total Primitive Blocks : 107
+ Total Processes        : 112
+ Total Traceable Variables  : 18
+ Total Scalar Nets and Variables : 208
+
+ Total Simulation Time: 0.4 sec
+
+ Current Memory Usage: 295.158 Meg
+
+Sat Oct 24 01:46:47 2026
+

@@ -1,0 +1,257 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : Adder_8_bit.vf
+// /___/   /\     Timestamp : 10/23/2026 15:36:44
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family artix7 -verilog /home/ise/shared/tech_day/calculator2/Adder_8_bit.vf -w /home/ise/shared/tech_day/calculator2/Adder_8_bit.sch
+//Design Name: Adder_8_bit
+//Device: artix7
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module Full_adder_MUSER_Adder_8_bit(A, 
+                                    B, 
+                                    Cin, 
+                                    Clear, 
+                                    Cout, 
+                                    Sum);
+
+    input A;
+    input B;
+    input Cin;
+    input Clear;
+   output Cout;
+   output Sum;
+   
+   wire XLXN_2;
+   wire XLXN_9;
+   wire XLXN_13;
+   wire XLXN_15;
+   wire XLXN_17;
+   wire XLXN_20;
+   wire XLXN_21;
+   wire XLXN_22;
+   wire XLXN_55;
+   wire XLXN_57;
+   
+   XOR2  XLXI_1 (.I0(XLXN_9), 
+                .I1(XLXN_17), 
+                .O(XLXN_2));
+   XOR2  XLXI_2 (.I0(XLXN_15), 
+                .I1(XLXN_2), 
+                .O(XLXN_13));
+   AND2  XLXI_3 (.I0(XLXN_17), 
+                .I1(XLXN_9), 
+                .O(XLXN_55));
+   AND2  XLXI_4 (.I0(XLXN_17), 
+                .I1(XLXN_15), 
+                .O(XLXN_57));
+   AND2  XLXI_5 (.I0(Clear), 
+                .I1(A), 
+                .O(XLXN_17));
+   AND2  XLXI_6 (.I0(B), 
+                .I1(Clear), 
+                .O(XLXN_9));
+   AND2  XLXI_7 (.I0(Cin), 
+                .I1(Clear), 
+                .O(XLXN_15));
+   AND2  XLXI_8 (.I0(XLXN_9), 
+                .I1(XLXN_15), 
+                .O(XLXN_20));
+   AND2  XLXI_9 (.I0(Clear), 
+                .I1(XLXN_13), 
+                .O(Sum));
+   AND2  XLXI_10 (.I0(XLXN_22), 
+                 .I1(Clear), 
+                 .O(Cout));
+   OR2  XLXI_11 (.I0(XLXN_57), 
+                .I1(XLXN_55), 
+                .O(XLXN_21));
+   OR2  XLXI_12 (.I0(XLXN_20), 
+                .I1(XLXN_21), 
+                .O(XLXN_22));
+endmodule
+`timescale 1ns / 1ps
+
+module Adder_8_bit(A, 
+                   B, 
+                   Clear, 
+                   Cout, 
+                   Sum);
+
+    input [7:0] A;
+    input [7:0] B;
+    input Clear;
+   output Cout;
+   output [7:0] Sum;
+   
+   wire XLXN_8;
+   wire XLXN_9;
+   wire XLXN_10;
+   wire XLXN_11;
+   wire XLXN_14;
+   wire XLXN_16;
+   wire XLXN_17;
+   wire XLXN_42;
+   wire XLXN_43;
+   wire XLXN_44;
+   wire XLXN_45;
+   wire XLXN_46;
+   wire XLXN_47;
+   wire XLXN_48;
+   wire XLXN_49;
+   wire XLXN_50;
+   wire XLXN_101;
+   wire XLXN_102;
+   wire XLXN_103;
+   wire XLXN_104;
+   wire XLXN_105;
+   wire XLXN_106;
+   wire XLXN_107;
+   wire XLXN_108;
+   wire XLXN_109;
+   wire XLXN_110;
+   wire XLXN_111;
+   wire XLXN_112;
+   wire XLXN_113;
+   wire XLXN_114;
+   wire XLXN_115;
+   wire XLXN_116;
+   wire XLXN_126;
+   
+   Full_adder_MUSER_Adder_8_bit  XLXI_1 (.A(XLXN_101), 
+                                        .B(XLXN_102), 
+                                        .Cin(XLXN_8), 
+                                        .Clear(Clear), 
+                                        .Cout(XLXN_50), 
+                                        .Sum(XLXN_49));
+   Full_adder_MUSER_Adder_8_bit  XLXI_2 (.A(XLXN_103), 
+                                        .B(XLXN_104), 
+                                        .Cin(XLXN_9), 
+                                        .Clear(Clear), 
+                                        .Cout(XLXN_8), 
+                                        .Sum(XLXN_48));
+   Full_adder_MUSER_Adder_8_bit  XLXI_3 (.A(XLXN_105), 
+                                        .B(XLXN_106), 
+                                        .Cin(XLXN_10), 
+                                        .Clear(Clear), 
+                                        .Cout(XLXN_9), 
+                                        .Sum(XLXN_47));
+   Full_adder_MUSER_Adder_8_bit  XLXI_4 (.A(XLXN_107), 
+                                        .B(XLXN_108), 
+                                        .Cin(XLXN_11), 
+                                        .Clear(Clear), 
+                                        .Cout(XLXN_10), 
+                                        .Sum(XLXN_46));
+   Full_adder_MUSER_Adder_8_bit  XLXI_5 (.A(XLXN_109), 
+                                        .B(XLXN_110), 
+                                        .Cin(XLXN_14), 
+                                        .Clear(Clear), 
+                                        .Cout(XLXN_11), 
+                                        .Sum(XLXN_45));
+   Full_adder_MUSER_Adder_8_bit  XLXI_6 (.A(XLXN_111), 
+                                        .B(XLXN_112), 
+                                        .Cin(XLXN_16), 
+                                        .Clear(Clear), 
+                                        .Cout(XLXN_14), 
+                                        .Sum(XLXN_44));
+   Full_adder_MUSER_Adder_8_bit  XLXI_7 (.A(XLXN_113), 
+                                        .B(XLXN_114), 
+                                        .Cin(XLXN_17), 
+                                        .Clear(Clear), 
+                                        .Cout(XLXN_16), 
+                                        .Sum(XLXN_43));
+   Full_adder_MUSER_Adder_8_bit  XLXI_8 (.A(XLXN_115), 
+                                        .B(XLXN_116), 
+                                        .Cin(XLXN_126), 
+                                        .Clear(Clear), 
+                                        .Cout(XLXN_17), 
+                                        .Sum(XLXN_42));
+   AND2  XLXI_17 (.I0(A[7]), 
+                 .I1(Clear), 
+                 .O(XLXN_101));
+   AND2  XLXI_18 (.I0(Clear), 
+                 .I1(B[7]), 
+                 .O(XLXN_102));
+   AND2  XLXI_19 (.I0(A[6]), 
+                 .I1(Clear), 
+                 .O(XLXN_103));
+   AND2  XLXI_20 (.I0(Clear), 
+                 .I1(B[6]), 
+                 .O(XLXN_104));
+   AND2  XLXI_21 (.I0(A[5]), 
+                 .I1(Clear), 
+                 .O(XLXN_105));
+   AND2  XLXI_22 (.I0(Clear), 
+                 .I1(B[5]), 
+                 .O(XLXN_106));
+   AND2  XLXI_23 (.I0(A[4]), 
+                 .I1(Clear), 
+                 .O(XLXN_107));
+   AND2  XLXI_24 (.I0(Clear), 
+                 .I1(B[4]), 
+                 .O(XLXN_108));
+   AND2  XLXI_25 (.I0(A[3]), 
+                 .I1(Clear), 
+                 .O(XLXN_109));
+   AND2  XLXI_26 (.I0(Clear), 
+                 .I1(B[3]), 
+                 .O(XLXN_110));
+   AND2  XLXI_27 (.I0(A[2]), 
+                 .I1(Clear), 
+                 .O(XLXN_111));
+   AND2  XLXI_28 (.I0(Clear), 
+                 .I1(B[2]), 
+                 .O(XLXN_112));
+   AND2  XLXI_29 (.I0(A[1]), 
+                 .I1(Clear), 
+                 .O(XLXN_113));
+   AND2  XLXI_30 (.I0(Clear), 
+                 .I1(B[1]), 
+                 .O(XLXN_114));
+   AND2  XLXI_31 (.I0(A[0]), 
+                 .I1(Clear), 
+                 .O(XLXN_115));
+   AND2  XLXI_32 (.I0(Clear), 
+                 .I1(B[0]), 
+                 .O(XLXN_116));
+   AND2  XLXI_33 (.I0(XLXN_50), 
+                 .I1(Clear), 
+                 .O(Cout));
+   AND2  XLXI_34 (.I0(Clear), 
+                 .I1(XLXN_49), 
+                 .O(Sum[7]));
+   AND2  XLXI_35 (.I0(Clear), 
+                 .I1(XLXN_48), 
+                 .O(Sum[6]));
+   AND2  XLXI_36 (.I0(Clear), 
+                 .I1(XLXN_47), 
+                 .O(Sum[5]));
+   AND2  XLXI_37 (.I0(Clear), 
+                 .I1(XLXN_46), 
+                 .O(Sum[4]));
+   AND2  XLXI_38 (.I0(Clear), 
+                 .I1(XLXN_45), 
+                 .O(Sum[3]));
+   AND2  XLXI_39 (.I0(Clear), 
+                 .I1(XLXN_44), 
+                 .O(Sum[2]));
+   AND2  XLXI_40 (.I0(Clear), 
+                 .I1(XLXN_43), 
+                 .O(Sum[1]));
+   AND2  XLXI_41 (.I0(Clear), 
+                 .I1(XLXN_42), 
+                 .O(Sum[0]));
+   GND  XLXI_75 (.G(XLXN_126));
+endmodule

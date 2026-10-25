@@ -1,0 +1,3 @@
+sch2sym -intstyle ise -family artix7 -w -refsym Twos_complement_8_bit /home/ise/shared/tech_day/calculator2/Twos_complement_8_bit.sch /home/ise/shared/tech_day/calculator2/Twos_complement_8_bit.sym 
+sch2sym -intstyle ise -family artix7 -w -refsym Twos_complement_8_bit /home/ise/shared/tech_day/calculator2/Twos_complement_8_bit.sch /home/ise/shared/tech_day/calculator2/Twos_complement_8_bit.sym 
+sch2sym -intstyle ise -family artix7 -w -refsym Twos_complement_8_bit /home/ise/shared/tech_day/calculator2/Twos_complement_8_bit.sch /home/ise/shared/tech_day/calculator2/Twos_complement_8_bit.sym 

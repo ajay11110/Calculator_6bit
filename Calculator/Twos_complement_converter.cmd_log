@@ -1,0 +1,1 @@
+sch2sym -intstyle ise -family artix7 -refsym Twos_complement_converter /home/ise/shared/tech_day/calculator2/Twos_complement_converter.sch /home/ise/shared/tech_day/calculator2/Twos_complement_converter.sym 

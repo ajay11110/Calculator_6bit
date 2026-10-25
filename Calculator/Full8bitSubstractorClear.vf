@@ -1,0 +1,256 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : Full8bitSubstractorClear.vf
+// /___/   /\     Timestamp : 10/23/2026 15:36:44
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family artix7 -verilog /home/ise/shared/tech_day/calculator2/Full8bitSubstractorClear.vf -w /home/ise/shared/tech_day/calculator2/Full8bitSubstractorClear.sch
+//Design Name: Full8bitSubstractorClear
+//Device: artix7
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module FullSubstractor_MUSER_Full8bitSubstractorClear(A, 
+                                                      B, 
+                                                      Bin, 
+                                                      Clear, 
+                                                      Bout, 
+                                                      D);
+
+    input A;
+    input B;
+    input Bin;
+    input Clear;
+   output Bout;
+   output D;
+   
+   wire XLXN_2;
+   wire XLXN_4;
+   wire XLXN_6;
+   wire XLXN_14;
+   wire XLXN_17;
+   wire XLXN_18;
+   wire XLXN_19;
+   wire XLXN_20;
+   wire XLXN_21;
+   wire XLXN_53;
+   wire XLXN_111;
+   
+   XOR2  XLXI_1 (.I0(XLXN_111), 
+                .I1(XLXN_2), 
+                .O(XLXN_4));
+   XOR2  XLXI_2 (.I0(XLXN_20), 
+                .I1(XLXN_4), 
+                .O(XLXN_6));
+   AND2  XLXI_3 (.I0(Clear), 
+                .I1(A), 
+                .O(XLXN_2));
+   AND2  XLXI_6 (.I0(Clear), 
+                .I1(XLXN_6), 
+                .O(D));
+   AND2  XLXI_7 (.I0(XLXN_21), 
+                .I1(Clear), 
+                .O(Bout));
+   AND2  XLXI_8 (.I0(XLXN_111), 
+                .I1(XLXN_14), 
+                .O(XLXN_17));
+   AND2  XLXI_9 (.I0(XLXN_20), 
+                .I1(XLXN_19), 
+                .O(XLXN_18));
+   OR2  XLXI_10 (.I0(XLXN_17), 
+                .I1(XLXN_18), 
+                .O(XLXN_21));
+   INV  XLXI_11 (.I(XLXN_2), 
+                .O(XLXN_14));
+   INV  XLXI_12 (.I(XLXN_4), 
+                .O(XLXN_19));
+   AND2  XLXI_17 (.I0(Bin), 
+                 .I1(Clear), 
+                 .O(XLXN_20));
+   AND2  XLXI_45 (.I0(B), 
+                 .I1(Clear), 
+                 .O(XLXN_111));
+endmodule
+`timescale 1ns / 1ps
+
+module Full8bitSubstractorClear(A, 
+                                B, 
+                                Clear, 
+                                Bout, 
+                                D);
+
+    input [7:0] A;
+    input [7:0] B;
+    input Clear;
+   output Bout;
+   output [7:0] D;
+   
+   wire XLXN_35;
+   wire XLXN_36;
+   wire XLXN_37;
+   wire XLXN_38;
+   wire XLXN_39;
+   wire XLXN_44;
+   wire XLXN_45;
+   wire XLXN_48;
+   wire XLXN_49;
+   wire XLXN_54;
+   wire XLXN_56;
+   wire XLXN_123;
+   wire XLXN_124;
+   wire XLXN_125;
+   wire XLXN_126;
+   wire XLXN_127;
+   wire XLXN_128;
+   wire XLXN_129;
+   wire XLXN_130;
+   wire XLXN_142;
+   wire XLXN_143;
+   wire XLXN_145;
+   wire XLXN_146;
+   wire XLXN_147;
+   wire XLXN_148;
+   wire XLXN_149;
+   wire XLXN_268;
+   wire XLXN_272;
+   wire XLXN_273;
+   wire XLXN_274;
+   wire XLXN_275;
+   wire XLXN_276;
+   wire XLXN_277;
+   
+   FullSubstractor_MUSER_Full8bitSubstractorClear  XLXI_1 (.A(XLXN_35), 
+                                                          .B(XLXN_56), 
+                                                          .Bin(XLXN_148), 
+                                                          .Clear(Clear), 
+                                                          .Bout(XLXN_124), 
+                                                          .D(XLXN_123));
+   FullSubstractor_MUSER_Full8bitSubstractorClear  XLXI_2 (.A(XLXN_36), 
+                                                          .B(XLXN_54), 
+                                                          .Bin(XLXN_147), 
+                                                          .Clear(Clear), 
+                                                          .Bout(XLXN_148), 
+                                                          .D(XLXN_125));
+   FullSubstractor_MUSER_Full8bitSubstractorClear  XLXI_3 (.A(XLXN_37), 
+                                                          .B(XLXN_276), 
+                                                          .Bin(XLXN_146), 
+                                                          .Clear(Clear), 
+                                                          .Bout(XLXN_147), 
+                                                          .D(XLXN_126));
+   FullSubstractor_MUSER_Full8bitSubstractorClear  XLXI_4 (.A(XLXN_38), 
+                                                          .B(XLXN_49), 
+                                                          .Bin(XLXN_145), 
+                                                          .Clear(Clear), 
+                                                          .Bout(XLXN_146), 
+                                                          .D(XLXN_127));
+   FullSubstractor_MUSER_Full8bitSubstractorClear  XLXI_5 (.A(XLXN_39), 
+                                                          .B(XLXN_48), 
+                                                          .Bin(XLXN_277), 
+                                                          .Clear(Clear), 
+                                                          .Bout(XLXN_145), 
+                                                          .D(XLXN_128));
+   FullSubstractor_MUSER_Full8bitSubstractorClear  XLXI_6 (.A(XLXN_274), 
+                                                          .B(XLXN_275), 
+                                                          .Bin(XLXN_143), 
+                                                          .Clear(Clear), 
+                                                          .Bout(XLXN_277), 
+                                                          .D(XLXN_129));
+   FullSubstractor_MUSER_Full8bitSubstractorClear  XLXI_7 (.A(XLXN_272), 
+                                                          .B(XLXN_273), 
+                                                          .Bin(XLXN_142), 
+                                                          .Clear(Clear), 
+                                                          .Bout(XLXN_143), 
+                                                          .D(XLXN_130));
+   FullSubstractor_MUSER_Full8bitSubstractorClear  XLXI_8 (.A(XLXN_44), 
+                                                          .B(XLXN_45), 
+                                                          .Bin(XLXN_149), 
+                                                          .Clear(Clear), 
+                                                          .Bout(XLXN_142), 
+                                                          .D(XLXN_268));
+   AND2  XLXI_9 (.I0(Clear), 
+                .I1(A[7]), 
+                .O(XLXN_35));
+   AND2  XLXI_18 (.I0(B[7]), 
+                 .I1(Clear), 
+                 .O(XLXN_56));
+   AND2  XLXI_19 (.I0(B[6]), 
+                 .I1(Clear), 
+                 .O(XLXN_54));
+   AND2  XLXI_20 (.I0(Clear), 
+                 .I1(A[6]), 
+                 .O(XLXN_36));
+   AND2  XLXI_21 (.I0(B[5]), 
+                 .I1(Clear), 
+                 .O(XLXN_276));
+   AND2  XLXI_22 (.I0(Clear), 
+                 .I1(A[5]), 
+                 .O(XLXN_37));
+   AND2  XLXI_23 (.I0(B[4]), 
+                 .I1(Clear), 
+                 .O(XLXN_49));
+   AND2  XLXI_24 (.I0(Clear), 
+                 .I1(A[4]), 
+                 .O(XLXN_38));
+   AND2  XLXI_25 (.I0(B[3]), 
+                 .I1(Clear), 
+                 .O(XLXN_48));
+   AND2  XLXI_26 (.I0(Clear), 
+                 .I1(A[3]), 
+                 .O(XLXN_39));
+   AND2  XLXI_27 (.I0(B[2]), 
+                 .I1(Clear), 
+                 .O(XLXN_275));
+   AND2  XLXI_28 (.I0(Clear), 
+                 .I1(A[2]), 
+                 .O(XLXN_274));
+   AND2  XLXI_29 (.I0(B[1]), 
+                 .I1(Clear), 
+                 .O(XLXN_273));
+   AND2  XLXI_30 (.I0(Clear), 
+                 .I1(A[1]), 
+                 .O(XLXN_272));
+   AND2  XLXI_31 (.I0(B[0]), 
+                 .I1(Clear), 
+                 .O(XLXN_45));
+   AND2  XLXI_32 (.I0(Clear), 
+                 .I1(A[0]), 
+                 .O(XLXN_44));
+   AND2  XLXI_33 (.I0(Clear), 
+                 .I1(XLXN_123), 
+                 .O(D[7]));
+   AND2  XLXI_34 (.I0(XLXN_125), 
+                 .I1(Clear), 
+                 .O(D[6]));
+   AND2  XLXI_35 (.I0(XLXN_126), 
+                 .I1(Clear), 
+                 .O(D[5]));
+   AND2  XLXI_36 (.I0(XLXN_127), 
+                 .I1(Clear), 
+                 .O(D[4]));
+   AND2  XLXI_37 (.I0(XLXN_128), 
+                 .I1(Clear), 
+                 .O(D[3]));
+   AND2  XLXI_38 (.I0(XLXN_129), 
+                 .I1(Clear), 
+                 .O(D[2]));
+   AND2  XLXI_39 (.I0(XLXN_130), 
+                 .I1(Clear), 
+                 .O(D[1]));
+   AND2  XLXI_40 (.I0(XLXN_268), 
+                 .I1(Clear), 
+                 .O(D[0]));
+   AND2  XLXI_41 (.I0(XLXN_124), 
+                 .I1(Clear), 
+                 .O(Bout));
+   GND  XLXI_144 (.G(XLXN_149));
+endmodule

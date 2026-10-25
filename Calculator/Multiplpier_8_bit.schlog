@@ -1,0 +1,14 @@
+select figure at 3047 2121 8 -branches -sn=1
+select figure at 3047 2121 8 -branches -all -sn=1
+select figure at 1975 3108 8 -branches -sn=1
+select figure at 1975 3108 8 -branches -all -sn=1
+select figure at 954 6765 8 -branches -sn=1
+select figure at 4839 2197 8 -branches -sn=1
+select figure at 4454 2163 8 -branches -sn=1
+select figure at 4579 2076 8 -branches -sn=1
+select figure at 4639 2258 8 -branches -sn=1
+select figure at 4690 2201 8 -branches -sn=1
+select figure at 4562 2366 8 -branches -sn=1
+select figure at 5133 2488 8 -branches -sn=1
+select figure at 5163 2555 8 -branches -sn=1
+select figure at 5217 2400 8 -branches -sn=1

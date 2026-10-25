@@ -1,0 +1,1 @@
+sch2sym -intstyle ise -family artix7 -w -refsym Converter_8_bit_t_16_bit_Negative_logic /home/ise/shared/tech_day/calculator2/Converter_8_bit_t_16_bit_Negative_logic.sch /home/ise/shared/tech_day/calculator2/Converter_8_bit_t_16_bit_Negative_logic.sym 

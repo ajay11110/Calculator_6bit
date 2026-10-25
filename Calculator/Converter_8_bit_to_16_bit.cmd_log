@@ -1,0 +1,1 @@
+sch2sym -intstyle ise -family artix7 -w -refsym Converter_8_bit_to_16_bit /home/ise/shared/tech_day/calculator2/Converter_8_bit_to_16_bit.sch /home/ise/shared/tech_day/calculator2/Converter_8_bit_to_16_bit.sym 

@@ -1,0 +1,19 @@
+MODULE Divider_8_bit_block
+	SUBMODULE Divider_unit
+		INSTANCE XLXI_1
+	SUBMODULE Divider_unit
+		INSTANCE XLXI_2
+	SUBMODULE Divider_unit
+		INSTANCE XLXI_3
+	SUBMODULE Divider_unit
+		INSTANCE XLXI_4
+	SUBMODULE Divider_unit
+		INSTANCE XLXI_5
+	SUBMODULE Divider_unit
+		INSTANCE XLXI_6
+	SUBMODULE Divider_unit
+		INSTANCE XLXI_7
+	SUBMODULE Divider_unit
+		INSTANCE XLXI_8
+	SUBMODULE Divider_unit
+		INSTANCE XLXI_9

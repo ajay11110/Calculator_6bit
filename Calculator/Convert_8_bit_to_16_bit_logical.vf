@@ -1,0 +1,274 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : Convert_8_bit_to_16_bit_logical.vf
+// /___/   /\     Timestamp : 10/23/2026 15:36:56
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family artix7 -verilog /home/ise/shared/tech_day/calculator2/Convert_8_bit_to_16_bit_logical.vf -w /home/ise/shared/tech_day/calculator2/Convert_8_bit_to_16_bit_logical.sch
+//Design Name: Convert_8_bit_to_16_bit_logical
+//Device: artix7
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module 
+      
+      
+      
+      Converter_8_bit_t_16_bit_Negative_logic_MUSER_Convert_8_bit_to_16_bit_logical(A, 
+                                                                                
+           Y);
+
+    input [7:0] A;
+   output [15:0] Y;
+   
+   wire XLXN_9;
+   wire XLXN_10;
+   wire XLXN_11;
+   wire XLXN_12;
+   wire XLXN_13;
+   wire XLXN_14;
+   wire XLXN_15;
+   wire XLXN_46;
+   
+   BUF  XLXI_13 (.I(XLXN_9), 
+                .O(Y[15]));
+   BUF  XLXI_32 (.I(XLXN_10), 
+                .O(Y[14]));
+   BUF  XLXI_33 (.I(XLXN_11), 
+                .O(Y[13]));
+   BUF  XLXI_34 (.I(XLXN_12), 
+                .O(Y[12]));
+   BUF  XLXI_35 (.I(XLXN_13), 
+                .O(Y[11]));
+   BUF  XLXI_36 (.I(XLXN_14), 
+                .O(Y[10]));
+   BUF  XLXI_37 (.I(XLXN_15), 
+                .O(Y[9]));
+   BUF  XLXI_38 (.I(XLXN_46), 
+                .O(Y[8]));
+   BUF  XLXI_39 (.I(A[7]), 
+                .O(Y[7]));
+   BUF  XLXI_40 (.I(A[6]), 
+                .O(Y[6]));
+   BUF  XLXI_41 (.I(A[4]), 
+                .O(Y[4]));
+   BUF  XLXI_42 (.I(A[5]), 
+                .O(Y[5]));
+   BUF  XLXI_43 (.I(A[3]), 
+                .O(Y[3]));
+   BUF  XLXI_44 (.I(A[1]), 
+                .O(Y[1]));
+   BUF  XLXI_46 (.I(A[0]), 
+                .O(Y[0]));
+   BUF  XLXI_48 (.I(A[2]), 
+                .O(Y[2]));
+   VCC  XLXI_49 (.P(XLXN_9));
+   VCC  XLXI_50 (.P(XLXN_10));
+   VCC  XLXI_51 (.P(XLXN_11));
+   VCC  XLXI_52 (.P(XLXN_12));
+   VCC  XLXI_53 (.P(XLXN_13));
+   VCC  XLXI_54 (.P(XLXN_14));
+   VCC  XLXI_55 (.P(XLXN_15));
+   VCC  XLXI_56 (.P(XLXN_46));
+endmodule
+`timescale 1ns / 1ps
+
+module Converter_8_bit_to_16_bit_MUSER_Convert_8_bit_to_16_bit_logical(A, 
+                                                                       Y);
+
+    input [7:0] A;
+   output [15:0] Y;
+   
+   wire XLXN_19;
+   wire XLXN_20;
+   wire XLXN_21;
+   wire XLXN_22;
+   wire XLXN_23;
+   wire XLXN_24;
+   wire XLXN_25;
+   wire XLXN_46;
+   
+   GND  XLXI_1 (.G(XLXN_25));
+   GND  XLXI_2 (.G(XLXN_24));
+   GND  XLXI_3 (.G(XLXN_23));
+   GND  XLXI_4 (.G(XLXN_22));
+   GND  XLXI_5 (.G(XLXN_21));
+   GND  XLXI_6 (.G(XLXN_20));
+   GND  XLXI_7 (.G(XLXN_19));
+   BUF  XLXI_24 (.I(XLXN_19), 
+                .O(Y[15]));
+   BUF  XLXI_32 (.I(XLXN_20), 
+                .O(Y[14]));
+   BUF  XLXI_33 (.I(XLXN_21), 
+                .O(Y[13]));
+   BUF  XLXI_34 (.I(XLXN_22), 
+                .O(Y[12]));
+   BUF  XLXI_35 (.I(XLXN_23), 
+                .O(Y[11]));
+   BUF  XLXI_36 (.I(XLXN_24), 
+                .O(Y[10]));
+   BUF  XLXI_37 (.I(XLXN_25), 
+                .O(Y[9]));
+   BUF  XLXI_38 (.I(XLXN_46), 
+                .O(Y[8]));
+   BUF  XLXI_39 (.I(A[7]), 
+                .O(Y[7]));
+   BUF  XLXI_40 (.I(A[6]), 
+                .O(Y[6]));
+   BUF  XLXI_41 (.I(A[4]), 
+                .O(Y[4]));
+   BUF  XLXI_42 (.I(A[5]), 
+                .O(Y[5]));
+   BUF  XLXI_43 (.I(A[3]), 
+                .O(Y[3]));
+   BUF  XLXI_44 (.I(A[1]), 
+                .O(Y[1]));
+   BUF  XLXI_46 (.I(A[0]), 
+                .O(Y[0]));
+   GND  XLXI_47 (.G(XLXN_46));
+   BUF  XLXI_48 (.I(A[2]), 
+                .O(Y[2]));
+endmodule
+`timescale 1ns / 1ps
+
+module Mux_2x1_MUSER_Convert_8_bit_to_16_bit_logical(A, 
+                                                     B, 
+                                                     S, 
+                                                     Y);
+
+    input A;
+    input B;
+    input S;
+   output Y;
+   
+   wire XLXN_1;
+   wire XLXN_2;
+   wire XLXN_4;
+   
+   AND2  XLXI_1 (.I0(S), 
+                .I1(B), 
+                .O(XLXN_1));
+   AND2  XLXI_2 (.I0(XLXN_4), 
+                .I1(A), 
+                .O(XLXN_2));
+   OR2  XLXI_3 (.I0(XLXN_2), 
+               .I1(XLXN_1), 
+               .O(Y));
+   INV  XLXI_4 (.I(S), 
+               .O(XLXN_4));
+endmodule
+`timescale 1ns / 1ps
+
+module Mux_2_x_1_16bit_MUSER_Convert_8_bit_to_16_bit_logical(A, 
+                                                             B, 
+                                                             S, 
+                                                             Y);
+
+    input [15:0] A;
+    input [15:0] B;
+    input S;
+   output [15:0] Y;
+   
+   
+   Mux_2x1_MUSER_Convert_8_bit_to_16_bit_logical  XLXI_1 (.A(A[6]), 
+                                                         .B(B[6]), 
+                                                         .S(S), 
+                                                         .Y(Y[6]));
+   Mux_2x1_MUSER_Convert_8_bit_to_16_bit_logical  XLXI_2 (.A(A[5]), 
+                                                         .B(B[5]), 
+                                                         .S(S), 
+                                                         .Y(Y[5]));
+   Mux_2x1_MUSER_Convert_8_bit_to_16_bit_logical  XLXI_3 (.A(A[4]), 
+                                                         .B(B[4]), 
+                                                         .S(S), 
+                                                         .Y(Y[4]));
+   Mux_2x1_MUSER_Convert_8_bit_to_16_bit_logical  XLXI_4 (.A(A[3]), 
+                                                         .B(B[3]), 
+                                                         .S(S), 
+                                                         .Y(Y[3]));
+   Mux_2x1_MUSER_Convert_8_bit_to_16_bit_logical  XLXI_5 (.A(A[2]), 
+                                                         .B(B[2]), 
+                                                         .S(S), 
+                                                         .Y(Y[2]));
+   Mux_2x1_MUSER_Convert_8_bit_to_16_bit_logical  XLXI_9 (.A(A[1]), 
+                                                         .B(B[1]), 
+                                                         .S(S), 
+                                                         .Y(Y[1]));
+   Mux_2x1_MUSER_Convert_8_bit_to_16_bit_logical  XLXI_10 (.A(A[0]), 
+                                                          .B(B[0]), 
+                                                          .S(S), 
+                                                          .Y(Y[0]));
+   Mux_2x1_MUSER_Convert_8_bit_to_16_bit_logical  XLXI_11 (.A(A[15]), 
+                                                          .B(B[15]), 
+                                                          .S(S), 
+                                                          .Y(Y[15]));
+   Mux_2x1_MUSER_Convert_8_bit_to_16_bit_logical  XLXI_12 (.A(A[14]), 
+                                                          .B(B[14]), 
+                                                          .S(S), 
+                                                          .Y(Y[14]));
+   Mux_2x1_MUSER_Convert_8_bit_to_16_bit_logical  XLXI_13 (.A(A[13]), 
+                                                          .B(B[13]), 
+                                                          .S(S), 
+                                                          .Y(Y[13]));
+   Mux_2x1_MUSER_Convert_8_bit_to_16_bit_logical  XLXI_14 (.A(A[12]), 
+                                                          .B(B[12]), 
+                                                          .S(S), 
+                                                          .Y(Y[12]));
+   Mux_2x1_MUSER_Convert_8_bit_to_16_bit_logical  XLXI_15 (.A(A[11]), 
+                                                          .B(B[11]), 
+                                                          .S(S), 
+                                                          .Y(Y[11]));
+   Mux_2x1_MUSER_Convert_8_bit_to_16_bit_logical  XLXI_16 (.A(A[10]), 
+                                                          .B(B[10]), 
+                                                          .S(S), 
+                                                          .Y(Y[10]));
+   Mux_2x1_MUSER_Convert_8_bit_to_16_bit_logical  XLXI_17 (.A(A[9]), 
+                                                          .B(B[9]), 
+                                                          .S(S), 
+                                                          .Y(Y[9]));
+   Mux_2x1_MUSER_Convert_8_bit_to_16_bit_logical  XLXI_18 (.A(A[8]), 
+                                                          .B(B[8]), 
+                                                          .S(S), 
+                                                          .Y(Y[8]));
+   Mux_2x1_MUSER_Convert_8_bit_to_16_bit_logical  XLXI_19 (.A(A[7]), 
+                                                          .B(B[7]), 
+                                                          .S(S), 
+                                                          .Y(Y[7]));
+endmodule
+`timescale 1ns / 1ps
+
+module Convert_8_bit_to_16_bit_logical(A, 
+                                       O);
+
+    input [7:0] A;
+   output [15:0] O;
+   
+   wire [15:0] XLXN_3;
+   wire [15:0] XLXN_4;
+   
+   Mux_2_x_1_16bit_MUSER_Convert_8_bit_to_16_bit_logical  XLXI_4 
+         (.A(XLXN_3[15:0]), 
+                                                                 
+         .B(XLXN_4[15:0]), 
+                                                                 .S(A[7]), 
+                                                                 .Y(O[15:0]));
+   Converter_8_bit_to_16_bit_MUSER_Convert_8_bit_to_16_bit_logical  XLXI_5 
+         (.A(A[7:0]), 
+                                                                           
+         .Y(XLXN_3[15:0]));
+   
+         Converter_8_bit_t_16_bit_Negative_logic_MUSER_Convert_8_bit_to_16_bit_logical 
+          XLXI_6 (.A(A[7:0]), 
+                                                                                
+                  .Y(XLXN_4[15:0]));
+endmodule

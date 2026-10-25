@@ -1,0 +1,28 @@
+Command line:
+   Binary_to_BCD_Converter_8_bit_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  59458
+
+Sat Oct 24 13:29:18 2026
+
+
+ Elaboration Time: 0.13 sec
+
+ Current Memory Usage: 219.369 Meg
+
+ Total Signals          : 1219
+ Total Nets             : 317
+ Total Signal Drivers   : 301
+ Total Blocks           : 310
+ Total Primitive Blocks : 297
+ Total Processes        : 302
+ Total Traceable Variables  : 18
+ Total Scalar Nets and Variables : 397
+
+ Total Simulation Time: 0.15 sec
+
+ Current Memory Usage: 296.968 Meg
+
+Sat Oct 24 13:31:40 2026
+

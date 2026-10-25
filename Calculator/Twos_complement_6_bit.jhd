@@ -1,0 +1,17 @@
+MODULE Twos_complement_6_bit
+	SUBMODULE halfAdder_clear
+		INSTANCE XLXI_1
+	SUBMODULE halfAdder_clear
+		INSTANCE XLXI_2
+	SUBMODULE halfAdder_clear
+		INSTANCE XLXI_3
+	SUBMODULE halfAdder_clear
+		INSTANCE XLXI_4
+	SUBMODULE halfAdder_clear
+		INSTANCE XLXI_5
+	SUBMODULE halfAdder_clear
+		INSTANCE XLXI_6
+	SUBMODULE halfAdder_clear
+		INSTANCE XLXI_7
+	SUBMODULE halfAdder_clear
+		INSTANCE XLXI_8

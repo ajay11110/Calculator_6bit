@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "unisims_ver" -lib "unimacro_ver" -lib "xilinxcorelib_ver" -lib "secureip" -o "/home/ise/shared/tech_day/calculator2/Calculator_6_bit_isim_beh.exe" -prj "/home/ise/shared/tech_day/calculator2/Calculator_6_bit_beh.prj" "work.Calculator_6_bit" "work.glbl" 

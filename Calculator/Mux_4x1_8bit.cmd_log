@@ -1,0 +1,1 @@
+sch2sym -intstyle ise -family artix7 -w -refsym Mux_4x1_8bit /home/ise/shared/tech_day/calculator2/Mux_4x1_8bit.sch /home/ise/shared/tech_day/calculator2/Mux_4x1_8bit.sym 
