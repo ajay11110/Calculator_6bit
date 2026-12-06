@@ -75,7 +75,6 @@
       <branch xil_pn:name="Implementation"/>
       <branch xil_pn:name="BehavioralSim"/>
     </file>
-    <file xil_pn:fileType="FILE_SYMBOL" xil_pn:name="Converter_7_bit_to_8_bit.sym" xil_pn:origination="imported"/>
     <file xil_pn:fileType="FILE_VERILOG" xil_pn:name="Converter_7_bit_to_8_bit.vf">
       <branch xil_pn:name="Implementation"/>
       <branch xil_pn:name="BehavioralSim"/>
@@ -172,7 +171,6 @@
     <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="Signed_to_unsigned_converter_beh.prj"/>
     <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="Signed_to_unsigned_converter_isim_beh.exe"/>
     <file xil_pn:fileType="FILE_ISIM_MISC" xil_pn:name="Signed_to_unsigned_converter_isim_beh.wdb"/>
-    <file xil_pn:fileType="FILE_SYMBOL" xil_pn:name="Two_complement_7_bit.sym" xil_pn:origination="imported"/>
     <file xil_pn:fileType="FILE_VERILOG" xil_pn:name="Two_complement_7_bit.vf">
       <branch xil_pn:name="Implementation"/>
       <branch xil_pn:name="BehavioralSim"/>
@@ -219,34 +217,10 @@
     <transform xil_pn:end_ts="1792897440" xil_pn:in_ck="-8853639438883403961" xil_pn:name="TRAN_schematicsToHdlSim" xil_pn:prop_ck="4240731840349494738" xil_pn:start_ts="1792897437">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
-      <outfile xil_pn:name="Add_3_logic.vf"/>
-      <outfile xil_pn:name="Adder_8_bit.vf"/>
-      <outfile xil_pn:name="Binary_to_BCD_Converter_8_bit.vf"/>
-      <outfile xil_pn:name="Binary_to_BCD_converter_16_bit.vf"/>
-      <outfile xil_pn:name="Calculator_6_bit.vf"/>
-      <outfile xil_pn:name="Calculator_7_bit.vf"/>
-      <outfile xil_pn:name="Convert_8_bit_to_16_bit_logical.vf"/>
-      <outfile xil_pn:name="Converter_1_bit_to_8_bit.vf"/>
-      <outfile xil_pn:name="Converter_7_bit_to_8_bit.vf"/>
-      <outfile xil_pn:name="Converter_8_bit_t_16_bit_Negative_logic.vf"/>
-      <outfile xil_pn:name="Converter_8_bit_to_16_bit.vf"/>
-      <outfile xil_pn:name="Divider_8_bit.vf"/>
-      <outfile xil_pn:name="Divider_8_bit_block.vf"/>
-      <outfile xil_pn:name="Divider_unit.vf"/>
-      <outfile xil_pn:name="Four_bit_2X1_Mux.vf"/>
-      <outfile xil_pn:name="Full8bitSubstractorClear.vf"/>
-      <outfile xil_pn:name="FullSubstractor.vf"/>
-      <outfile xil_pn:name="Full_adder.vf"/>
-      <outfile xil_pn:name="Multiplpier_8_bit.vf"/>
-      <outfile xil_pn:name="Mux_2_x_1_16bit.vf"/>
-      <outfile xil_pn:name="Mux_2x1.vf"/>
-      <outfile xil_pn:name="Mux_4x1_16_bit.vf"/>
-      <outfile xil_pn:name="Mux_4x1_1bit.vf"/>
-      <outfile xil_pn:name="Mux_4x1_8bit.vf"/>
-      <outfile xil_pn:name="Signed_to_unsigned_converter.vf"/>
-      <outfile xil_pn:name="Two_complement_7_bit.vf"/>
-      <outfile xil_pn:name="Twos_complement_8_bit.vf"/>
-      <outfile xil_pn:name="halfAdder_clear.vf"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="InputRemoved"/>
+      <status xil_pn:value="OutputRemoved"/>
     </transform>
     <transform xil_pn:end_ts="1792848550" xil_pn:name="TRAN_regenerateCoresSim" xil_pn:prop_ck="3932944419120972377" xil_pn:start_ts="1792848550">
       <status xil_pn:value="SuccessfullyRun"/>
@@ -255,59 +229,33 @@
     <transform xil_pn:end_ts="1792896808" xil_pn:in_ck="-7639238535806456883" xil_pn:name="TRAN_copyPostAbstractToPreSimulation" xil_pn:start_ts="1792896808">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
-      <outfile xil_pn:name="Add_3_logic.vf"/>
-      <outfile xil_pn:name="Adder_8_bit.vf"/>
-      <outfile xil_pn:name="Binary_to_BCD_Converter_8_bit.vf"/>
-      <outfile xil_pn:name="Binary_to_BCD_converter_16_bit.vf"/>
-      <outfile xil_pn:name="Calculator_6_bit.vf"/>
-      <outfile xil_pn:name="Calculator_7_bit.vf"/>
-      <outfile xil_pn:name="Convert_8_bit_to_16_bit_logical.vf"/>
-      <outfile xil_pn:name="Converter_1_bit_to_8_bit.vf"/>
-      <outfile xil_pn:name="Converter_7_bit_to_8_bit.vf"/>
-      <outfile xil_pn:name="Converter_8_bit_t_16_bit_Negative_logic.vf"/>
-      <outfile xil_pn:name="Converter_8_bit_to_16_bit.vf"/>
-      <outfile xil_pn:name="Divider_8_bit.vf"/>
-      <outfile xil_pn:name="Divider_8_bit_block.vf"/>
-      <outfile xil_pn:name="Divider_unit.vf"/>
-      <outfile xil_pn:name="FourBitTo8BitConverter.vf"/>
-      <outfile xil_pn:name="Four_bit_2X1_Mux.vf"/>
-      <outfile xil_pn:name="Full8bitSubstractorClear.vf"/>
-      <outfile xil_pn:name="FullSubstractor.vf"/>
-      <outfile xil_pn:name="Full_adder.vf"/>
-      <outfile xil_pn:name="Multiplpier_8_bit.vf"/>
-      <outfile xil_pn:name="Mux_2_x_1_16bit.vf"/>
-      <outfile xil_pn:name="Mux_2x1.vf"/>
-      <outfile xil_pn:name="Mux_4x1_16_bit.vf"/>
-      <outfile xil_pn:name="Mux_4x1_1bit.vf"/>
-      <outfile xil_pn:name="Mux_4x1_8bit.vf"/>
-      <outfile xil_pn:name="Signed_to_unsigned_converter.vf"/>
-      <outfile xil_pn:name="Two_complement_7_bit.vf"/>
-      <outfile xil_pn:name="Twos_complement_6_bit.vf"/>
-      <outfile xil_pn:name="Twos_complement_8_bit.vf"/>
-      <outfile xil_pn:name="Twos_complement_converter.vf"/>
-      <outfile xil_pn:name="converter_6_bit_to_8_bit.vf"/>
-      <outfile xil_pn:name="halfAdder_clear.vf"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="InputRemoved"/>
+      <status xil_pn:value="OutputRemoved"/>
     </transform>
     <transform xil_pn:end_ts="1792897448" xil_pn:in_ck="-7639238535806456883" xil_pn:name="TRAN_ISimulateBehavioralModelRunFuse" xil_pn:prop_ck="-2812222604745929321" xil_pn:start_ts="1792897440">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="OutOfDateForProperties"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
       <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="InputRemoved"/>
       <status xil_pn:value="OutputChanged"/>
-      <outfile xil_pn:name="Calculator_6_bit_beh.prj"/>
-      <outfile xil_pn:name="Calculator_6_bit_isim_beh.exe"/>
-      <outfile xil_pn:name="fuse.log"/>
-      <outfile xil_pn:name="isim"/>
-      <outfile xil_pn:name="isim.log"/>
-      <outfile xil_pn:name="xilinxsim.ini"/>
+      <status xil_pn:value="OutputRemoved"/>
     </transform>
     <transform xil_pn:end_ts="1792897448" xil_pn:in_ck="-1166432128105967799" xil_pn:name="TRAN_ISimulateBehavioralModel" xil_pn:prop_ck="-3285952687697417030" xil_pn:start_ts="1792897448">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="OutOfDateForProperties"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
       <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="InputRemoved"/>
       <status xil_pn:value="OutputChanged"/>
-      <outfile xil_pn:name="Calculator_6_bit_isim_beh.wdb"/>
-      <outfile xil_pn:name="isim.cmd"/>
-      <outfile xil_pn:name="isim.log"/>
+      <status xil_pn:value="OutputRemoved"/>
     </transform>
     <transform xil_pn:end_ts="1792849176" xil_pn:name="TRAN_copyInitialToXSTAbstractSynthesis" xil_pn:start_ts="1792849176">
       <status xil_pn:value="SuccessfullyRun"/>
@@ -320,34 +268,9 @@
       <status xil_pn:value="OutOfDateForOutputs"/>
       <status xil_pn:value="InputAdded"/>
       <status xil_pn:value="InputChanged"/>
+      <status xil_pn:value="InputRemoved"/>
       <status xil_pn:value="OutputChanged"/>
-      <outfile xil_pn:name="Add_3_logic.vf"/>
-      <outfile xil_pn:name="Adder_8_bit.vf"/>
-      <outfile xil_pn:name="Binary_to_BCD_Converter_8_bit.vf"/>
-      <outfile xil_pn:name="Binary_to_BCD_converter_16_bit.vf"/>
-      <outfile xil_pn:name="Calculator_7_bit.vf"/>
-      <outfile xil_pn:name="Convert_8_bit_to_16_bit_logical.vf"/>
-      <outfile xil_pn:name="Converter_1_bit_to_8_bit.vf"/>
-      <outfile xil_pn:name="Converter_7_bit_to_8_bit.vf"/>
-      <outfile xil_pn:name="Converter_8_bit_t_16_bit_Negative_logic.vf"/>
-      <outfile xil_pn:name="Converter_8_bit_to_16_bit.vf"/>
-      <outfile xil_pn:name="Divider_8_bit.vf"/>
-      <outfile xil_pn:name="Divider_8_bit_block.vf"/>
-      <outfile xil_pn:name="Divider_unit.vf"/>
-      <outfile xil_pn:name="Four_bit_2X1_Mux.vf"/>
-      <outfile xil_pn:name="Full8bitSubstractorClear.vf"/>
-      <outfile xil_pn:name="FullSubstractor.vf"/>
-      <outfile xil_pn:name="Full_adder.vf"/>
-      <outfile xil_pn:name="Multiplpier_8_bit.vf"/>
-      <outfile xil_pn:name="Mux_2_x_1_16bit.vf"/>
-      <outfile xil_pn:name="Mux_2x1.vf"/>
-      <outfile xil_pn:name="Mux_4x1_16_bit.vf"/>
-      <outfile xil_pn:name="Mux_4x1_1bit.vf"/>
-      <outfile xil_pn:name="Mux_4x1_8bit.vf"/>
-      <outfile xil_pn:name="Signed_to_unsigned_converter.vf"/>
-      <outfile xil_pn:name="Two_complement_7_bit.vf"/>
-      <outfile xil_pn:name="Twos_complement_8_bit.vf"/>
-      <outfile xil_pn:name="halfAdder_clear.vf"/>
+      <status xil_pn:value="OutputRemoved"/>
     </transform>
     <transform xil_pn:end_ts="1792849187" xil_pn:name="TRAN_regenerateCores" xil_pn:prop_ck="3932944419120972377" xil_pn:start_ts="1792849187">
       <status xil_pn:value="SuccessfullyRun"/>
@@ -378,20 +301,9 @@
       <status xil_pn:value="OutOfDateForPredecessor"/>
       <status xil_pn:value="OutOfDateForOutputs"/>
       <status xil_pn:value="InputChanged"/>
+      <status xil_pn:value="InputRemoved"/>
       <status xil_pn:value="OutputChanged"/>
       <status xil_pn:value="OutputRemoved"/>
-      <outfile xil_pn:name="Calculator_7_bit.jhd"/>
-      <outfile xil_pn:name="Calculator_7_bit.lso"/>
-      <outfile xil_pn:name="Calculator_7_bit.ngc"/>
-      <outfile xil_pn:name="Calculator_7_bit.ngr"/>
-      <outfile xil_pn:name="Calculator_7_bit.prj"/>
-      <outfile xil_pn:name="Calculator_7_bit.stx"/>
-      <outfile xil_pn:name="Calculator_7_bit.syr"/>
-      <outfile xil_pn:name="Calculator_7_bit.xst"/>
-      <outfile xil_pn:name="Calculator_7_bit_xst.xrpt"/>
-      <outfile xil_pn:name="_xmsgs/xst.xmsgs"/>
-      <outfile xil_pn:name="webtalk_pn.xml"/>
-      <outfile xil_pn:name="xst"/>
     </transform>
   </transforms>
 
